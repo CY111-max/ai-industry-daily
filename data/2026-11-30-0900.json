@@ -4,8 +4,40 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-11-30T04:29:56.949Z",
+  "updatedAt": "2026-11-30T08:58:40.009Z",
   "items": [
+    {
+      "id": "31bfd2f48cc793692bd4ce370a2b0230",
+      "title": "大型圈粉现场！元点机器人携人形机器人矩阵亮相高交会，家庭陪伴机器人M1成现场“孩子王”",
+      "source": "OFweek机器人",
+      "time": "2026-11-30T16:32:00.000Z",
+      "url": "https://robot.ofweek.com/2026-11/ART-898890-8460-30714271.html",
+      "digest": "元点机器人在深圳高交会展示人形机器人矩阵，家庭陪伴机器人M1亮相。"
+    },
+    {
+      "id": "00c0a961cb2a9a0447b0b669246ac2f6",
+      "title": "融资缩水近7成，具身智能何以挺过寒冬？",
+      "source": "OFweek机器人",
+      "time": "2026-11-30T16:25:00.000Z",
+      "url": "https://robot.ofweek.com/2026-11/ART-898890-8420-30714263.html",
+      "digest": "报道称具身智能领域融资规模缩水近七成，行业经历从高估值到部分公司破产的冷热分化。"
+    },
+    {
+      "id": "d3fc9780e70a39f6ff84d417a85db166",
+      "title": "64万一台，工厂几年回本？WalkerS3发布背后，优必选还没算完的那笔账",
+      "source": "OFweek机器人",
+      "time": "2026-11-30T15:39:00.000Z",
+      "url": "https://robot.ofweek.com/2026-11/ART-898890-8420-30714234.html",
+      "digest": "优必选上半年全尺寸人形机器人销量921台、收入5.90亿元，单台均价约64万元，工厂回本周期受关注。"
+    },
+    {
+      "id": "828cdf092332f7b3aab79a476fa71f61",
+      "title": "四十余股涨停，宇树科技封板：人形机器人在交易什么？",
+      "source": "OFweek机器人",
+      "time": "2026-11-30T13:37:00.000Z",
+      "url": "https://robot.ofweek.com/2026-11/ART-898890-12001-30714169.html",
+      "digest": "A股人形机器人板块四十余股涨停，宇树科技20cm封板，上纬新材、维宏股份等跟涨。"
+    },
     {
       "id": "805960ecad04f05b130bd8d1d1042879",
       "title": "我国智能SAR卫星成功入轨 太空算力再进一步",
@@ -37,6 +69,14 @@
       "time": "2026-11-30T12:00:00.000Z",
       "url": "https://www.gkzhan.com/news/detail/197950.html",
       "digest": "三星电子将于明年1月CES 2027首次公开自研人形机器人，为其7月成立CEO直属机器人推进部门后的首项成果。"
+    },
+    {
+      "id": "428e816591764418927ddca78c0a8433",
+      "title": "中国巨石桐乡基地年产20万吨玻纤池窑拉丝生产线提前启动冷修技改",
+      "source": "智能制造网",
+      "time": "2026-11-30T11:45:02.000Z",
+      "url": "https://www.gkzhan.com/news/detail/197959.html",
+      "digest": "中国巨石桐乡基地年产20万吨玻纤池窑拉丝生产线启动冷修技改，涉及窑炉安全运维与装备迭代升级。"
     },
     {
       "id": "4cbdc7cfa1f3f49d97f84fd3e625ef04",
@@ -95,6 +135,126 @@
       "digest": "中国塑料机械工业协会在舟山召开《称重式拌料混合机》团体标准第二次讨论会，规范产品技术要求以推动塑料配料环节自动化升级。"
     },
     {
+      "id": "003cf5ccf2281aa67442b4a7efa5fa0e",
+      "title": "Claude 连生图模型都没有，为什么能做出史上最牛 PPT",
+      "source": "爱范儿",
+      "time": "2026-11-30T08:34:20.000Z",
+      "url": "https://www.ifanr.com/1696529?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "Claude Opus 5.6以代码生成方式制作交互式PPT走红，开发者讨论代码生成插画在部分场景优于生图模型。"
+    },
+    {
+      "id": "65211af93f991d573f4499a0ec0f474c",
+      "title": "文远知行获 ISO 24089 认证，成首个获得该项国际化专业认证的自动驾驶企业",
+      "source": "IT之家",
+      "time": "2026-11-30T08:24:55.000Z",
+      "url": "https://www.ithome.com/1/034/561.htm",
+      "digest": "文远知行通过德凯评估获ISO 24089软件升级认证，成首个获该认证的自动驾驶企业。"
+    },
+    {
+      "id": "1e0c46954a9365f646b18baa8ef5f769",
+      "title": "AI 大模型周榜：谷歌 Gemini 4 Neon xHigh 登综合榜第 3，字节 Seedream 5.5 首秀杀入生图榜第 11",
+      "source": "IT之家",
+      "time": "2026-11-30T08:01:33.000Z",
+      "url": "https://www.ithome.com/1/034/506.htm",
+      "digest": "Arena第48周榜单：谷歌Gemini 4 Neon xHigh列综合榜第3，字节Seedream 5.5首次入榜居生图榜第11。"
+    },
+    {
+      "id": "571b16c02c5e13dca72f3aaa1b612e99",
+      "title": "韩国“亚洲最大”GW 级数据中心动工，消息称 Anthropic 有意租赁",
+      "source": "IT之家",
+      "time": "2026-11-30T07:40:15.000Z",
+      "url": "https://www.ithome.com/1/034/465.htm",
+      "digest": "韩国GS集团在江原道东海市动工2.4GW数据中心，号称亚洲最大，消息称Anthropic有意租赁。"
+    },
+    {
+      "id": "3ef004c7f7fcfdd7a2a416ad1bbc0985",
+      "title": "年薪 40 万美元的谷歌电气工程师自述：AI 时代我们被忽视了",
+      "source": "IT之家",
+      "time": "2026-11-30T07:22:33.000Z",
+      "url": "https://www.ithome.com/1/034/447.htm",
+      "digest": "谷歌电气工程师受访称AI时代硬件工程岗位被忽视，其年薪超40万美元，曾任职英特尔、微软。"
+    },
+    {
+      "id": "8653bef078228efd73af8b1caa406e52",
+      "title": "提升高性能 AI 芯片封装基板产能，日企 IBIDEN 宣布投资计划、土地收购",
+      "source": "IT之家",
+      "time": "2026-11-30T07:19:01.000Z",
+      "url": "https://www.ithome.com/1/034/442.htm",
+      "digest": "日本IBIDEN宣布投资1715亿日元并收购土地，扩大高性能IC封装基板产能，系英伟达供应链伙伴。"
+    },
+    {
+      "id": "7fc5a163b353eba3942141104838c4ce",
+      "title": "字节火山引擎发布音频创作模型 Seed Audio 1.5：支持视频参考、音频分轨",
+      "source": "IT之家",
+      "time": "2026-11-30T07:15:38.000Z",
+      "url": "https://www.ithome.com/1/034/440.htm",
+      "digest": "字节火山引擎发布音频创作模型Seed Audio 1.5，首次支持视频参考输入，可理解画面意图生成音频。"
+    },
+    {
+      "id": "bfd403ba7a274e1cb6b71ad9ac72fb88",
+      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+      "source": "量子位",
+      "time": "2026-11-30T07:03:30.000Z",
+      "url": "https://www.qbitai.com/2026/11/513872.html",
+      "digest": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎支撑国产AI算力底座建设。"
+    },
+    {
+      "id": "9f19b74eea268bbe499970c6c89b54ba",
+      "title": "前 OpenAI 研究员、“AI 预言家”阿申布伦纳：SK 海力士将是强化学习时代的英伟达",
+      "source": "IT之家",
+      "time": "2026-11-30T07:00:33.000Z",
+      "url": "https://www.ithome.com/1/034/434.htm",
+      "digest": "前OpenAI研究员阿申布伦纳称SK海力士为“强化学习时代的英伟达”，看好其AI存储芯片地位。"
+    },
+    {
+      "id": "87ddf02bd0715d431f31f4eac1b29e61",
+      "title": "曝韩国考虑延长互联网日志保存期限至 1 年，旨在打击 AI 作弊行为",
+      "source": "IT之家",
+      "time": "2026-11-30T06:57:30.000Z",
+      "url": "https://www.ithome.com/1/034/432.htm",
+      "digest": "韩国科技情报通信部研究修订《通信秘密保护法实施令》，拟将互联网日志保存期从3个月延至1年以查处AI作弊。"
+    },
+    {
+      "id": "0734346eecf7d0bd953a2f3890b277cf",
+      "title": "阿里发布 Qwen-Audio-3.1-Live 模型：支持边听边说边办事",
+      "source": "IT之家",
+      "time": "2026-11-30T06:48:12.000Z",
+      "url": "https://www.ithome.com/1/034/426.htm",
+      "digest": "阿里发布全双工实时语音模型Qwen-Audio-3.1-Live，支持边听边说边调用后台系统执行任务。"
+    },
+    {
+      "id": "98a3b81b6fdc0b4d3f92db4e37b5cc11",
+      "title": "匿名模型 HungerG 现身 Qoder，实为阶跃星辰 Step5 早期版本",
+      "source": "IT之家",
+      "time": "2026-11-30T06:46:06.000Z",
+      "url": "https://www.ithome.com/1/034/425.htm",
+      "digest": "匿名模型HungerG现身阿里Qoder平台，Qoder确认其为阶跃星辰Step 5早期版本，限时免费至当晚24时。"
+    },
+    {
+      "id": "aadb5422c0f94372efdd14dce6c1ed14",
+      "title": "巢匠推出桌面工业级智能 CNC，NestWorks C500 京东早鸟价34,999",
+      "source": "雷峰网",
+      "time": "2026-11-30T06:46:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/8qd4GM3qhP2HOdCI.html",
+      "digest": "巢匠科技推出桌面工业级智能CNC NestWorks C500，京东早鸟价34999元，面向金属零件加工。"
+    },
+    {
+      "id": "b69b152d308d97fad505728809390141",
+      "title": "台积电公布先进工艺路线图：2nm 家族将长期服役，A16 主打 AI 芯片",
+      "source": "IT之家",
+      "time": "2026-11-30T06:34:23.000Z",
+      "url": "https://www.ithome.com/1/034/421.htm",
+      "digest": "台积电在慕尼黑公布工艺路线图，2nm家族长期服役，N2U计划2028年推出，A16主打AI芯片。"
+    },
+    {
+      "id": "1366a5356df5d4723fd83c52df13be67",
+      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "source": "量子位",
+      "time": "2026-11-30T06:34:16.000Z",
+      "url": "https://www.qbitai.com/2026/11/513865.html",
+      "digest": "物原科技发布物理世界模拟器TensorOrbit，可10秒生成训练场，支持数千沙盒并行供智能体自主进化。"
+    },
+    {
       "id": "4fe664c73f7bd438351867931f6d1c38",
       "title": "韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示屏看答案",
       "source": "IT之家",
@@ -111,6 +271,14 @@
       "digest": "《山东省数据条例》12月1日施行，共8章66条，要求网络平台保证自动化决策透明，禁止利用数据算法实施不合理差别待遇。"
     },
     {
+      "id": "e51cf7995785216cee42b3a2d358202d",
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "source": "量子位",
+      "time": "2026-11-30T03:49:14.000Z",
+      "url": "https://www.qbitai.com/2026/11/513824.html",
+      "digest": "华人创业公司Axiom Math用AI攻破黎曼猜想升级版相关数学难题，成果发布于arXiv。"
+    },
+    {
       "id": "5a89934dbbb46174c5f5b19e29bd8e40",
       "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
       "source": "量子位",
@@ -119,12 +287,28 @@
       "digest": "范式智能开源Phai-A1与Phai-M1模型，权重上线Hugging Face和ModelScope；Phai-A1为35B MoE架构，面向代码与Agent"
     },
     {
+      "id": "0bdfbd508dc7d366249800900212a5da",
+      "title": "启境汽车亮相广州车展，发布全新品牌标识，以超越豪华标准构建卓越服务",
+      "source": "雷峰网",
+      "time": "2026-11-30T03:29:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/Wxal8i83HJrf2eZz.html",
+      "digest": "广汽与华为乾崑打造的高端品牌启境汽车亮相广州车展，发布新标识，全系按L3架构开发。"
+    },
+    {
       "id": "0e8f4f24641076159fbd6dc0193f09f2",
       "title": "消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6",
       "source": "IT之家",
       "time": "2026-11-30T03:25:49.000Z",
       "url": "https://www.ithome.com/1/034/360.htm",
       "digest": "据Notebookcheck报道，爆料称高通下一代旗舰芯片SM8A75不再支持LPDDR6内存，仅支持5.3GHz LPDDR5X。"
+    },
+    {
+      "id": "da08758dcb2a0498a34135ce6ccbc25f",
+      "title": "树根科技亮相bauma CHINA 2026！在这里看见工业智能新未来",
+      "source": "雷峰网",
+      "time": "2026-11-30T03:09:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/CPoKrDhhwDq9e69s.html",
+      "digest": "树根科技在bauma CHINA 2026展出五大智能体、ROOTPILOT 3D施工辅助系统及无人叉车等产品。"
     },
     {
       "id": "559c61cd6e395853bef309843969e52c",
@@ -239,6 +423,14 @@
       "digest": "宇树科技创始人王兴兴在WISE2026大会上预测，5到10年内中国机器人年产量可能超过2000万台。"
     },
     {
+      "id": "ad4370d968196388946b8a8e112c74b3",
+      "title": "喜讯 | 海德曼入选2026年浙江省人工智能应用标杆企业",
+      "source": "智能制造网",
+      "time": "2026-11-29T09:00:23.000Z",
+      "url": "https://www.gkzhan.com/news/detail/197968.html",
+      "digest": "浙江海德曼智能装备入选2026年浙江省人工智能应用标杆企业，聚焦AI与高端数控机床制造场景融合。"
+    },
+    {
       "id": "3f49361d7cdc5fa8ef3715cd9d33b3f9",
       "title": "腾讯AI赛马：WorkBuddy已立",
       "source": "量子位",
@@ -301,6 +493,14 @@
       "time": "2026-11-28T17:27:43.000Z",
       "url": "https://www.gkzhan.com/news/detail/197864.html",
       "digest": "本周机器人及具身智能产业链披露12起融资，至简动力完成1亿美元A轮前融资，章鱼动力完成数亿元新融资。"
+    },
+    {
+      "id": "e34c5c6dc1336acaf4fbc44517855239",
+      "title": "具身智能落地提速 炬坤机器人携灵巧手全栈方案亮相高交会",
+      "source": "智能制造网",
+      "time": "2026-11-28T17:27:43.000Z",
+      "url": "https://www.gkzhan.com/news/detail/197974.html",
+      "digest": "炬坤机器人在深圳高交会展示灵巧手全栈方案，面向人形机器人与工业自动化执行端。"
     },
     {
       "id": "6ebdab38cac58923f3edc19df4bc8e9d",
