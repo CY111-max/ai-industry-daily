@@ -4,7 +4,7 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-11-30T03:43:02.959Z",
+  "updatedAt": "2026-11-30T04:29:56.949Z",
   "items": [
     {
       "id": "805960ecad04f05b130bd8d1d1042879",
@@ -95,6 +95,30 @@
       "digest": "中国塑料机械工业协会在舟山召开《称重式拌料混合机》团体标准第二次讨论会，规范产品技术要求以推动塑料配料环节自动化升级。"
     },
     {
+      "id": "4fe664c73f7bd438351867931f6d1c38",
+      "title": "韩国“满分状元”作弊全过程曝光：微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示屏看答案",
+      "source": "IT之家",
+      "time": "2026-11-30T04:15:57.000Z",
+      "url": "https://www.ithome.com/1/034/385.htm",
+      "digest": "韩国税务师资格考试一考生三门满分，后自首承认用微型摄像头拍题、生成式AI解题及衣服微型屏看答案作弊。"
+    },
+    {
+      "id": "0407ff5ef06056aeba79775d744b670e",
+      "title": "《山东省数据条例》明起施行：要求网络平台禁止算法歧视，不得“大数据杀熟”",
+      "source": "IT之家",
+      "time": "2026-11-30T03:54:38.000Z",
+      "url": "https://www.ithome.com/1/034/369.htm",
+      "digest": "《山东省数据条例》12月1日施行，共8章66条，要求网络平台保证自动化决策透明，禁止利用数据算法实施不合理差别待遇。"
+    },
+    {
+      "id": "5a89934dbbb46174c5f5b19e29bd8e40",
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "source": "量子位",
+      "time": "2026-11-30T03:41:09.000Z",
+      "url": "https://www.qbitai.com/2026/11/513820.html",
+      "digest": "范式智能开源Phai-A1与Phai-M1模型，权重上线Hugging Face和ModelScope；Phai-A1为35B MoE架构，面向代码与Agent"
+    },
+    {
       "id": "0e8f4f24641076159fbd6dc0193f09f2",
       "title": "消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6",
       "source": "IT之家",
@@ -117,6 +141,14 @@
       "time": "2026-11-30T02:59:59.000Z",
       "url": "https://www.ithome.com/1/034/322.htm",
       "digest": "韩国筹备150亿美元市场稳定基金，Kospi早盘涨3%，三星电子、SK海力士等AI芯片股反弹。"
+    },
+    {
+      "id": "45957f0cdfca9bb3b2530cd30eede0e0",
+      "title": "阶跃认领匿名模型 HungerG，印奇透露 Step 5 即将正式发布",
+      "source": "雷峰网",
+      "time": "2026-11-30T02:25:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/BbhZRGijC6fr7gWS.html",
+      "digest": "阶跃星辰认领匿名模型HungerG，称其为Step 5早期测试版、同架构更高效；董事长印奇透露Step 5即将正式发布。"
     },
     {
       "id": "95e9ccbf8794b608adb6dfc23463f136",
