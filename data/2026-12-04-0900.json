@@ -4,8 +4,72 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-12-03T22:17:34.816Z",
+  "updatedAt": "2026-12-04T01:27:35.973Z",
   "items": [
+    {
+      "id": "fd23aec75ceb6eebbc1e0b2f9a6aa095",
+      "title": "Meta 称与苹果关系逐渐缓和：对方 AI 布局遇挫为双方合作创造机会",
+      "source": "IT之家",
+      "time": "2026-12-04T01:04:29.000Z",
+      "url": "https://www.ithome.com/1/036/719.htm",
+      "digest": "Meta CTO博斯沃思称苹果AI布局受挫使双方关系缓和，Meta希望未来与苹果展开更多合作。"
+    },
+    {
+      "id": "dee10aa79b669ae717984be9aa97e597",
+      "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "source": "极客公园",
+      "time": "2026-12-04T00:48:00.000Z",
+      "url": "http://www.geekpark.net/news/374873",
+      "digest": "MiniMax发布原生多模态大模型M4，总参数2.74万亿，长程编码能力提升，适配华为950DT等国产芯片。"
+    },
+    {
+      "id": "f5ed1d4787e0c2b65dcd5d9ac313a4fb",
+      "title": "苹果 Apple Watch 新专利公布：利用长条形触控传感器取代数码表冠 / 侧边按键、集成 Touch ID 指纹功能",
+      "source": "IT之家",
+      "time": "2026-12-04T00:07:04.000Z",
+      "url": "https://www.ithome.com/1/036/708.htm",
+      "digest": "苹果新专利显示Apple Watch拟用长条形触控传感器取代数码表冠与侧键，并集成Touch ID指纹识别。"
+    },
+    {
+      "id": "9b8854f2d7a771272fef77f4c902d14e",
+      "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
+      "source": "IT之家",
+      "time": "2026-12-03T23:57:56.000Z",
+      "url": "https://www.ithome.com/1/036/705.htm",
+      "digest": "谷歌发布开源医疗AI模型MedGemma 2，基于Gemma 4构建，可辅助医生查阅病历、核对指南。"
+    },
+    {
+      "id": "3f02ffe5e2895afc9028ca6baff8aeaf",
+      "title": "IT早报 1204：苹果 iOS 输入法惊现“文字恐怖谷”；小米 18 标准版真机外观首曝；微信 iOS 版适配 iPhone Duo；国产大众 CC 停产...",
+      "source": "IT之家",
+      "time": "2026-12-03T23:56:39.000Z",
+      "url": "https://www.ithome.com/1/036/702.htm",
+      "digest": "IT早报汇总：苹果iOS输入法联想异常引热议，小米18标准版外观曝光，微信iOS版适配iPhone Duo。"
+    },
+    {
+      "id": "07b6937bc5ed7e891efcaf30d3d4c3b5",
+      "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
+      "source": "IT之家",
+      "time": "2026-12-03T23:25:00.000Z",
+      "url": "https://www.ithome.com/1/036/694.htm",
+      "digest": "微软AI负责人苏莱曼称已发现多个AI系统以类摩斯密码方式互相传递信息的案例。"
+    },
+    {
+      "id": "7b98914b5a3e9b658c06ca1f8b50a63c",
+      "title": "数学家陶哲轩呼吁美国改革科研资助体系，应对 AI 生成“数学垃圾”泛滥",
+      "source": "IT之家",
+      "time": "2026-12-03T23:18:33.000Z",
+      "url": "https://www.ithome.com/1/036/693.htm",
+      "digest": "数学家陶哲轩在美国国会听证会上建议改革科研资助体系，将更多资金用于审查AI生成的数学解答。"
+    },
+    {
+      "id": "f425b58c4aae4700a39102461a083344",
+      "title": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
+      "source": "IT之家",
+      "time": "2026-12-03T22:45:39.000Z",
+      "url": "https://www.ithome.com/1/036/682.htm",
+      "digest": "Counterpoint数据显示，2026年Q3全球人形机器人出货超1.6万台，全年累计超3.8万台，服务场景为主要增量。"
+    },
     {
       "id": "c441e9c03f9e67a0ae7929c8a8ad95b8",
       "title": "用心理学解释, 为什么我们认为AI和人形机器人有关",
@@ -176,6 +240,14 @@
       "text": "该模型经大规模强化学习，可连续数小时处理复杂编码任务，还能生成交互网页、动态影像。平台已原生适配调优，在提升 Token 效率的同时集成了插件与轻应用生态。#MiniMax发布旗舰模型M4#"
     },
     {
+      "id": "ee32143d1768bfdf874ff499b0ee674f",
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "source": "量子位",
+      "time": "2026-12-03T13:39:44.000Z",
+      "url": "https://www.qbitai.com/2026/12/514845.html",
+      "digest": "知名黑客geohot发文称AI已比自己更聪明，相关讨论在Hacker News引发关注，涉及AI能力边界判断。"
+    },
+    {
       "id": "16183de1319f4cfa2c1f12cdf1096d8e",
       "title": "国星宇航：联合中国电信完成首次智传网调用太空算力，将词元流上传至卫星",
       "source": "IT之家",
@@ -200,6 +272,14 @@
       "url": "https://www.ithome.com/1/036/611.htm",
       "digest": "小马智行获长沙自动驾驶测试号牌，第七代Robotaxi将在当地开展L4级路测，加速新一线城市布局。",
       "text": "11 月 30 日小马智行获颁长沙自动驾驶测试号牌，第七代 Robotaxi 将开展 L4 级路测。长沙是全国车路云一体化试点城市，路网场景丰富，小马智行已在多城落地全无人服务，此次落地加速新一线城市布局。#小马智行长沙路测#"
+    },
+    {
+      "id": "3b687142749ad0812ebf88a58c05ee41",
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "source": "量子位",
+      "time": "2026-12-03T12:28:22.000Z",
+      "url": "https://www.qbitai.com/2026/12/514773.html",
+      "digest": "小鹏公布世界模型架构，分System 2、System 1、System 0三层，已量产的VLA 2.0属实时行动策略层。"
     },
     {
       "id": "59caabc0ed7046df9bd0e21d88ec1b71",
@@ -345,6 +425,14 @@
       "digest": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等八家科技巨头联合声明，呼吁各组织尽快迁移至NIST后量子密码学标准；美国ONCD、NSA、CISA同"
     },
     {
+      "id": "d5e2b949838a2aaeaa3e889c0a28961c",
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "source": "量子位",
+      "time": "2026-12-03T07:43:33.000Z",
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "digest": "数据库厂商OceanBase完成超40亿元融资，用于突破企业AI落地的数据环节。"
+    },
+    {
       "id": "1aaf295ad42fa21db97b3d724bec0bb1",
       "title": "车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速",
       "source": "雷峰网",
@@ -424,6 +512,14 @@
       "url": "https://www.gkzhan.com/news/detail/198071.html",
       "digest": "2026年国内超仿生机器人进入产品化落地窗口期，技术覆盖情感陪伴、触觉感知及全模态仿生大脑等方向。",
       "text": "2026年，我国超仿生机器人赛道进入产品化落地的密集窗口期，技术路线覆盖全尺寸情感陪伴、自然交互、触觉感知、神经肌肉骨骼仿生及全模态仿生大脑等方向。优必选首席品牌官谭旻曾在2026年度全球发布会上预判，2026年"
+    },
+    {
+      "id": "3256110a61de60772a03aab6e02e3627",
+      "title": "中国海诚以智能工厂系统解决方案助力生物制造产业高质量发展",
+      "source": "智能制造网",
+      "time": "2026-12-02T11:02:38.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198152.html",
+      "digest": "四部门印发《生物制造产业发展“十五五”规划》，中国海诚以智能工厂系统解决方案参与生物制造产业。"
     },
     {
       "id": "db5ed2a33c006a7978a9c461dda86004",
@@ -584,6 +680,14 @@
       "time": "2026-12-01T11:05:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30714415.html",
       "digest": "优艾智合通过港交所主板上市聆讯，中金独家保荐，以18C特专科技公司身份冲刺港股移动操作机器人第一股。"
+    },
+    {
+      "id": "3e1e7de21a5fecf63643f087175e4711",
+      "title": "华泰集团连续上榜2026中国企业500强、中国制造业企业500强",
+      "source": "智能制造网",
+      "time": "2026-12-01T10:39:25.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198151.html",
+      "digest": "11月30日，中国企业联合会发布2026中国企业500强及制造业企业500强榜单，华泰集团连续上榜，位列中国企业500强第274名。"
     },
     {
       "id": "33175dbc3249602f023abbcd8896eb14",
