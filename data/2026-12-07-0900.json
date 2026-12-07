@@ -4,7 +4,7 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-12-07T03:48:17.108Z",
+  "updatedAt": "2026-12-07T04:34:19.589Z",
   "items": [
     {
       "id": "92a75a7d1e99379f5a1b69304a51770c",
@@ -31,12 +31,36 @@
       "digest": "摩尔线程宣布全功能GPU MTT S5000首次实现单体智算集群2万卡批量交付，设备已上架点亮，主要用于大模型训练。"
     },
     {
+      "id": "9e1c02f2356a10330f015f6c73033b2a",
+      "title": "总投资10亿！小鹏又一项目开工，加码机器人",
+      "source": "智能制造网",
+      "time": "2026-12-07T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198235.html",
+      "digest": "小鹏科技园二期在广州天河开工，总投资10亿元，计划建设突出智能的车机协同创新中心，加码机器人业务。"
+    },
+    {
+      "id": "036ad26a17f46d88c16b0ab1dbca1674",
+      "title": "《重复使用运载火箭标准体系（1.0版）》印发",
+      "source": "智能制造网",
+      "time": "2026-12-07T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198236.html",
+      "digest": "国家航天局印发《重复使用运载火箭标准体系（1.0版）》，要求有关单位结合实际贯彻落实。"
+    },
+    {
       "id": "4b08d67b05a66321425adde0bb7030e4",
       "title": "宇树机器人走进奥迪工厂：机器人离“像工人一样干活”，还差几道坎？",
       "source": "OFweek机器人",
       "time": "2026-12-07T11:43:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30715186.html",
       "digest": "宇树G1机器人Eddie今年2月进入奥迪匈牙利杰尔工厂，在车身产线测试抓取并放置零件，但成功率仍有波动。"
+    },
+    {
+      "id": "7abbe313d3c7647f7575fbd139ef966e",
+      "title": "《智能制造数字孪生系统和工业具身智能系统》国家标准起草单位征集",
+      "source": "智能制造网",
+      "time": "2026-12-07T11:16:10.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198238.html",
+      "digest": "国标委下达2026年第十一批推荐性国家标准计划，现征集《智能制造数字孪生系统和工业具身智能系统》国家标准起草单位。"
     },
     {
       "id": "69205a74310008bf7795a6c6c63491b1",
@@ -69,6 +93,14 @@
       "time": "2026-12-07T10:48:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30715166.html",
       "digest": "报道称在人形机器人行业普遍展示运动能力之际，乐享科技更侧重商业化落地，但原文未披露其具体业务与业绩数据。"
+    },
+    {
+      "id": "a6e7895a00385c78b7bd732046fb5d27",
+      "title": "提前布局本土！摩尔线程 2 万卡 S5000 交付点亮，筑牢国产训练算力供给",
+      "source": "智能制造网",
+      "time": "2026-12-07T10:39:04.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198237.html",
+      "digest": "摩尔线程宣布其全功能GPU MTT S5000首次在单体智算集群实现2万卡批量交付，已收到终端客户反馈，推进国产训练算力规模化供给。"
     },
     {
       "id": "ddd1e12f6c8b222d9c79411f47792c9f",
@@ -135,6 +167,54 @@
       "digest": "小鹏科技园二期在广州天河正式开工，项目计划建设“车机协同创新中心”，总投资10亿元，加码机器人相关布局。"
     },
     {
+      "id": "afb790f8410b1b3c229ccb91f1459ab0",
+      "title": "OpenAI 下周在韩国开设其首家快闪店，推广 AI 智能体 Dots",
+      "source": "IT之家",
+      "time": "2026-12-07T04:23:08.000Z",
+      "url": "https://www.ithome.com/1/037/929.htm",
+      "digest": "OpenAI宣布12月17日起在韩国开设首家快闪店，为期四天，供参观者体验可处理日常事务的AI智能体Dots。"
+    },
+    {
+      "id": "465044ecd2fe283ce13e0d3e29745fac",
+      "title": "特斯拉上海超级工厂第 500 万辆整车下线，撑起全球近半交付",
+      "source": "IT之家",
+      "time": "2026-12-07T04:13:18.000Z",
+      "url": "https://www.ithome.com/1/037/926.htm",
+      "digest": "特斯拉上海超级工厂第500万辆整车下线，该工厂贡献特斯拉全球累计交付量近一半，并依托长三角本土供应链。"
+    },
+    {
+      "id": "e96ee3b96ad9a2ee2deba01c40a801d0",
+      "title": "马斯克：特斯拉将让优步司机转变为自动驾驶车队所有者",
+      "source": "IT之家",
+      "time": "2026-12-07T04:04:21.000Z",
+      "url": "https://www.ithome.com/1/037/923.htm",
+      "digest": "马斯克在采访中表示，特斯拉将让优步司机转变为自动驾驶车队所有者，并提及Grok Bot可助个人创办公司。"
+    },
+    {
+      "id": "5552bd7c6b3bf30566bc01a1826278d6",
+      "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+      "source": "爱范儿",
+      "time": "2026-12-07T04:00:00.000Z",
+      "url": "https://www.ifanr.com/1699109?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "彭博社Gurman披露苹果内部讨论建立面向AI Agent的应用商店，方案包括下载App时自动安装对应Agent，但内部对重构操作系统仍有分歧。"
+    },
+    {
+      "id": "563183b4cb6a19bbeb746e7aa31e5166",
+      "title": "TENKU 推出 PICO 5 口袋电脑：N300 芯片，集成电池、5.5\" FHD 五点触控屏",
+      "source": "IT之家",
+      "time": "2026-12-07T03:50:15.000Z",
+      "url": "https://www.ithome.com/1/037/919.htm",
+      "digest": "日本TENKU推出口袋电脑PICO 5，搭载英特尔酷睿i3-N300处理器、5.5英寸FHD触控屏，集成4000mAh电池，重440g。"
+    },
+    {
+      "id": "27eb1087554afac2e393ec4acc9ce051",
+      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+      "source": "量子位",
+      "time": "2026-12-07T03:48:56.000Z",
+      "url": "https://www.qbitai.com/2026/12/515661.html",
+      "digest": "脸谱心智发布面向回环模型的公开基准LoopBench，并提出中文术语与型号命名规范，其首个大规模回环DiT视频生成模型Dragon-1.0即将发布。"
+    },
+    {
       "id": "2ea617c83ee7cd2c41585b8f88c74948",
       "title": "地瓜机器人 CEO 王丛：芯片累计出货破 1000 万，明年将发三款“旭日 7”系列芯片",
       "source": "IT之家",
@@ -149,6 +229,14 @@
       "time": "2026-12-07T03:25:11.000Z",
       "url": "https://www.ithome.com/1/037/898.htm",
       "digest": "谷歌将1500年至2026年约2.4万篇数学与计算机论文用AI形式化验证并开源，其中1109篇被标注关键结论证伪。"
+    },
+    {
+      "id": "6b9b5122ad558b8d8fba33fb2b12971b",
+      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+      "source": "量子位",
+      "time": "2026-12-07T03:25:08.000Z",
+      "url": "https://www.qbitai.com/2026/12/515608.html",
+      "digest": "Pharos Tech团队基于瑞芯微RK3576平台打造桌面AI伙伴星喵，完成openvela系统移植与异构架构，将硬件能力封装为可扩展API。"
     },
     {
       "id": "91db47546f0e2b8dae67d436f83591ce",
@@ -181,6 +269,14 @@
       "time": "2026-12-07T02:00:39.000Z",
       "url": "https://www.ithome.com/1/037/853.htm",
       "digest": "成都人形机器人创新中心发布面向工业、工程级的全尺寸双足人形机器人鸿鹄贰号，高2.05米，搭载自研大脑与触觉感知。"
+    },
+    {
+      "id": "65629e72203349ce029f02e7617d9cc3",
+      "title": "中国模型的大规模 RL 终于跑通了",
+      "source": "雷峰网",
+      "time": "2026-12-07T01:59:00.000Z",
+      "url": "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html",
+      "digest": "MiniMax发布3T量级开源模型M4，支持大规模强化学习，并在国产昇腾950DT上实现单芯片1589 Token/s解码吞吐。"
     },
     {
       "id": "bfad58d7bd69b751970fd81e75448b53",
@@ -501,6 +597,14 @@
       "time": "2026-12-04T02:12:00.000Z",
       "url": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
       "digest": "巴菲特去世后约1600亿美元财富交子女管理的家族基金会处置；同日DeepSeek发布AI系统性风险管理政策，特斯拉叫停AI4.5车载芯片项目。"
+    },
+    {
+      "id": "ca582a32eace9a1da368d93dbd7c4c96",
+      "title": "2026年江苏省人工智能典型应用场景及技术产品供应商参考清单",
+      "source": "智能制造网",
+      "time": "2026-12-03T13:13:44.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198241.html",
+      "digest": "江苏省工信厅发布2026年人工智能典型应用场景及技术产品供应商参考清单，围绕智能检测、仓储管理等推进AI与制造业融合。"
     },
     {
       "id": "013f447eeaa0ddd900e04e40755e0710",
