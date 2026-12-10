@@ -4,7 +4,7 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-12-10T10:49:03.235Z",
+  "updatedAt": "2026-12-10T11:32:47.051Z",
   "items": [
     {
       "id": "2865f15b9fbe7f2bde7ca61c8e2e1722",
@@ -159,6 +159,14 @@
       "digest": "雷军发布视频介绍小米AI眼镜Pro智能识别功能，支持金融级虹膜支付，支付宝确认支持其AI付功能。"
     },
     {
+      "id": "dd97b05c0e5f2066c86eb7efbb331c21",
+      "title": "阿里最新视频生成大模型 HappyWan 已上架百度词元所",
+      "source": "雷峰网",
+      "time": "2026-12-10T09:26:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html",
+      "digest": "阿里视频生成大模型HappyWan上架百度词元所模型市场，可一次生成45秒视频，支持70个全模态参考与多语言。"
+    },
+    {
       "id": "b2878c399a3aa07c87ee0610b626e650",
       "title": "华为智能门锁 2 Pro 尊享版开售：AI 3D 人脸识别 3.0 + 掌静脉解锁，到手价 2720 元",
       "source": "IT之家",
@@ -167,12 +175,28 @@
       "digest": "华为智能门锁2 Pro尊享版开售，搭载AI 3D人脸识别3.0与掌静脉解锁，建议零售价3199元，到手价2720元。"
     },
     {
+      "id": "2589aaf040f8d0706789bc3592adcefe",
+      "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
+      "source": "雷峰网",
+      "time": "2026-12-10T09:23:00.000Z",
+      "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
+      "digest": "银河通用在2026生态大会首次发布全尺寸双足人形机器人，并介绍端到端架构与世界动作模型WAM。"
+    },
+    {
       "id": "6271cb963a14572f8f0f742a40df9c69",
       "title": "中国信息通信研究院最新大模型榜单出炉",
       "source": "智能制造网",
       "time": "2026-12-10T09:01:45.000Z",
       "url": "https://www.gkzhan.com/news/detail/198428.html",
       "digest": "中国信通院发布2026年12月“方升”大模型基准测试结果，Anthropic ClaudeFable5.2居综合能力榜首，OpenAI GPT-6.2Astra"
+    },
+    {
+      "id": "bf7e7bf7e5730f3ada08dd2f301d0e2b",
+      "title": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”",
+      "source": "雷峰网",
+      "time": "2026-12-10T08:49:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
+      "digest": "蚂蚁数科发布面向零售、餐饮及连锁行业的Agentar零售版OS，连接数据系统与AI智能体，已在多业态落地。"
     },
     {
       "id": "371acdb703d0b9be5acbb4b2e09c6752",
