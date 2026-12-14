@@ -1,0 +1,482 @@
+{
+  "id": "2026-12-14-0900",
+  "date": "2026-12-14",
+  "slot": "0900",
+  "slotLabel": "09:00",
+  "generation": "morning",
+  "updatedAt": "2026-12-14T10:13:40.578Z",
+  "items": [
+    {
+      "id": "088cab68d2164dd47447310875a45e36",
+      "title": "具身智能的分水岭，有人在造轮子，有人在修公路",
+      "source": "OFweek机器人",
+      "time": "2026-12-14T17:51:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30716609.html",
+      "digest": "具身研习社文章指出，具身智能硬件护城河被供应链填平、算法优势快速压缩，产业进入分化阶段。"
+    },
+    {
+      "id": "5a5f89257c2cc9f49a4401a966183535",
+      "title": "英伟达机器人副总裁称：AI智能体将让机器人落地提速100倍！",
+      "source": "OFweek机器人",
+      "time": "2026-12-14T17:09:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8610-30716568.html",
+      "digest": "英伟达机器人副总裁Deepu Talla受访称，AI智能体将让机器人落地提速100倍，涉及物理AI主线。"
+    },
+    {
+      "id": "6de142fdd7e756fe6c901b05216c5392",
+      "title": "特斯拉人形机器人造出1万台 却没卖出一台：马斯克年底要冲刺2500台/周",
+      "source": "OFweek机器人",
+      "time": "2026-12-14T16:48:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30716552.html",
+      "digest": "特斯拉计划12月第三至第四周将Optimus人形机器人周产量提升至2000至2500台，目前周产量约1000台。"
+    },
+    {
+      "id": "e928e7a0cc5e38a3e698cf2df818e994",
+      "title": "农业机器人转型物理AI公司，斩获完成3000万美元C轮融资！",
+      "source": "OFweek机器人",
+      "time": "2026-12-14T14:28:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12005-30716475.html",
+      "digest": "费城农业机器人公司Burro完成3000万美元C轮融资，由Capri Ventures与Catalyst Investors领投，转型物理AI。"
+    },
+    {
+      "id": "da71504bc27f7854d960e91400b5629a",
+      "title": "风口游牧者贾跃亭：放弃造车，再赌机器人",
+      "source": "OFweek机器人",
+      "time": "2026-12-14T13:58:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30716458.html",
+      "digest": "法拉第未来12月14日宣布计划整体出售整车业务及相关资产，退出整车制造，转向机器人领域。"
+    },
+    {
+      "id": "32d415d3df10ef152734e83747c65d33",
+      "title": "融资周报｜鹿明机器人完成数亿元融资，华威科完成数亿元B轮融资",
+      "source": "智能制造网",
+      "time": "2026-12-14T13:29:33.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198518.html",
+      "digest": "12月5日至11日国内外机器人及具身智能产业链披露12起融资，鹿明机器人完成数亿元A+轮、华威科完成数亿元B轮。"
+    },
+    {
+      "id": "9e1fec99c804829918fd5621ed85a072",
+      "title": "工业级物理AI赋能智慧物流！ABB机器人全新发布鞋服分拣自动供包方案",
+      "source": "智能制造网",
+      "time": "2026-12-14T13:29:26.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198591.html",
+      "digest": "ABB机器人发布首款基于视觉的端到端工业级物理AI方案，将AI Robot Trainer集成至鞋服分拣自动供包模块。"
+    },
+    {
+      "id": "41de5600c7ef43d13b1530b7beedec6e",
+      "title": "中国工业互联网研究院启动国芯国模检验检测行动",
+      "source": "智能制造网",
+      "time": "2026-12-14T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198569.html",
+      "digest": "中国工业互联网研究院与热数锦程共建工业可信Token服务中心，启动国芯国模检验检测行动。"
+    },
+    {
+      "id": "80428afb4f74bfce26842f62468d5a3a",
+      "title": "加快推进抗量子计算密码迁移，筑牢AI与量子时代数智安全底座",
+      "source": "智能制造网",
+      "time": "2026-12-14T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198575.html",
+      "digest": "文章指出AI与量子计算演进冲击现有密码体系，抗量子计算密码迁移已成保障关键信息基础设施安全的紧迫议题。"
+    },
+    {
+      "id": "a0461116a3c773a59a6c4ca5b6ae6daf",
+      "title": "中央经济工作会议定调！“人工智能＋”走进各行各业",
+      "source": "智能制造网",
+      "time": "2026-12-14T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198560.html",
+      "digest": "中央经济工作会议将“深化拓展‘人工智能+’、完善人工智能治理”列为明年经济工作重点任务。"
+    },
+    {
+      "id": "473fe8f51ecc510132cb08d0264d888f",
+      "title": "620万元！人形机器人大尺寸激光干涉动静态测长校准装置采购项目",
+      "source": "智能制造网",
+      "time": "2026-12-14T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198584.html",
+      "digest": "人形机器人大尺寸激光干涉动静态测长校准装置采购项目招标，预算620万元，2027年1月5日截止投标。"
+    },
+    {
+      "id": "3a23294a15ff63a3f9a605b19ceee0c4",
+      "title": "广东省人工智能专家委员会正式成立",
+      "source": "智能制造网",
+      "time": "2026-12-14T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198578.html",
+      "digest": "广东省人工智能专家委员会在深圳成立并召开首次会议，鹏城实验室主任高文等委员参加。"
+    },
+    {
+      "id": "cac85e633e08e5c7d91fa273e1b1cd1c",
+      "title": "2026具身智能机器人公共安全典型应用场景先锋案例鉴赏",
+      "source": "智能制造网",
+      "time": "2026-12-14T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198563.html",
+      "digest": "2026中国国际社会公共安全产品博览会发布具身智能机器人公共安全应用先锋案例，37家企业39个案例入选。"
+    },
+    {
+      "id": "2f950e46632a24cb05c0eaf91f26b907",
+      "title": "全球人形机器人TOP5出炉：智元第一、宇树紧追",
+      "source": "智能制造网",
+      "time": "2026-12-14T11:50:31.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198425.html",
+      "digest": "Counterpoint Research数据显示2026年第三季度全球人形机器人出货超1.6万台，智元机器人以28.8%份额居首，宇树紧随其后。"
+    },
+    {
+      "id": "df0e7782ed7ac99cd2c72284f8179780",
+      "title": "早报|预期AI推理将成为2027年人形机器人发展核心；高通宣布收购见臻科技",
+      "source": "智能制造网",
+      "time": "2026-12-14T11:50:31.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198336.html",
+      "digest": "早报称OpenAI计划2027年推出首款AI硬件产品，高通宣布收购见臻科技，业内预期AI推理将成人形机器人发展核心。"
+    },
+    {
+      "id": "17b2fd49a6b7b490dd8ef6449ffc0cd9",
+      "title": "造车12年不足20辆，机器人10个月1597台：退市边缘的贾跃亭，讲了个新故事",
+      "source": "OFweek机器人",
+      "time": "2026-12-14T11:24:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8460-30716395.html",
+      "digest": "法拉第未来（FFAI）收到纳斯达克退市函后交付首台工业人形机器人，标价约87万元，公告称仅为POC未进产线。"
+    },
+    {
+      "id": "279bb7c55a7358aadb6e9423535369f3",
+      "title": "用互联网视频训机器人，子午线光年完成亿元级融资",
+      "source": "智能制造网",
+      "time": "2026-12-14T10:53:05.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198592.html",
+      "digest": "通用物理AI公司子午线光年完成亿元级种子轮融资，高瓴创投领投、红杉中国等跟投，资金用于技术迭代与商业化落地。"
+    },
+    {
+      "id": "6d22a6499ae14e958dbc84f0fdb7e0b2",
+      "title": "海康威视60亿机器人IPO撤单，万名员工40%原始股悬空",
+      "source": "OFweek机器人",
+      "time": "2026-12-14T10:28:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30716359.html",
+      "digest": "海康威视12月11日公告终止分拆海康机器人至创业板上市并撤回申请，待12月28日股东会表决。"
+    },
+    {
+      "id": "84e1c50a93b6b94207f6df7454fb16a8",
+      "title": "北京物联网智能技术应用协会第三届第二次会员大会顺利召开",
+      "source": "智能制造网",
+      "time": "2026-12-14T10:23:23.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198572.html",
+      "digest": "北京物联网智能技术应用协会12月11日在首钢园召开第三届第二次会员大会，复盘年度工作并面向“十五五”规划产业方向。"
+    },
+    {
+      "id": "1615bd32ccd1912e439a5b1be0b39942",
+      "title": "三部门：小汽车等消费税征收环节后移后，企业不得借税收政策调整恶意调价、虚假宣传",
+      "source": "IT之家",
+      "time": "2026-12-14T09:50:51.000Z",
+      "url": "https://www.ithome.com/1/041/673.htm",
+      "digest": "财政部等三部门公告，2027年起小汽车等5品目消费税征收环节后移至零售环节，要求企业不得借政策调整恶意调价或虚假宣传。"
+    },
+    {
+      "id": "ec46540af162540f042fd2525738fde8",
+      "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+      "source": "爱范儿",
+      "time": "2026-12-14T09:49:48.000Z",
+      "url": "https://www.ifanr.com/1700882?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "Apple开发者关系国际业务负责人谢恩伟在东京受访表示，AI时代需重新定义开发者，苹果通过多形态硬件与跨端统一体验支持开发者创意。"
+    },
+    {
+      "id": "732025722d01716db524ebb6ecff54d2",
+      "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+      "source": "IT之家",
+      "time": "2026-12-14T09:44:03.000Z",
+      "url": "https://www.ithome.com/1/041/665.htm",
+      "digest": "松延动力发布仿生机器人X-Head 1全身版，并推出IP形象“默渊”，为X-Head 1系列首次打造完整仿生身形，支持多模态交互。"
+    },
+    {
+      "id": "7b06f249434d69de30f005045b9ea09f",
+      "title": "谷歌 AI 模型 Gemini 4 明年 1 月 12 日起对缓存写入涨价，按基础输入 1.25 倍计价",
+      "source": "IT之家",
+      "time": "2026-12-14T09:27:12.000Z",
+      "url": "https://www.ithome.com/1/041/645.htm",
+      "digest": "谷歌Gemini API文档显示，2027年1月12日起Gemini 4全系模型缓存写入按基础输入价1.25倍计费，缓存读取价格维持不变。"
+    },
+    {
+      "id": "9ab2cac5350ae2fcedcd71f3de64a8cd",
+      "title": "Lucid 将召回超 2.7 万辆 Air 电动汽车：副驾安全气囊可能无法展开",
+      "source": "IT之家",
+      "time": "2026-12-14T09:26:31.000Z",
+      "url": "https://www.ithome.com/1/041/644.htm",
+      "digest": "美国车企Lucid召回27826辆Air电动汽车，涉及2022至2026款，因制造失误副驾安全气囊可能无法正常展开。"
+    },
+    {
+      "id": "66f03f3df0f803864da5829585c1303d",
+      "title": "海光信息预告：明日 HAIC 2026 大会发布芯片新品",
+      "source": "IT之家",
+      "time": "2026-12-14T09:25:45.000Z",
+      "url": "https://www.ithome.com/1/041/643.htm",
+      "digest": "海光信息宣布将于12月15日HAIC 2026大会发布芯片新品，从设计图看应为深度计算处理器DCU而非CPU。"
+    },
+    {
+      "id": "3a70708be05aad16ce26d1924f92e543",
+      "title": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
+      "source": "IT之家",
+      "time": "2026-12-14T08:51:10.000Z",
+      "url": "https://www.ithome.com/1/041/634.htm",
+      "digest": "微软承认XBOX平台AI审核工具误判，导致部分《GTA6》玩家账号被封，现已修复并解封。"
+    },
+    {
+      "id": "2c0991d852ab3fd6bdcc16f6150d1521",
+      "title": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
+      "source": "IT之家",
+      "time": "2026-12-14T08:10:36.000Z",
+      "url": "https://www.ithome.com/1/041/611.htm",
+      "digest": "北京亦庄宣布2027年4月18日举办人形机器人半程马拉松，竞速组取消遥控操作与备用机器人，要求一机到底自主完赛。"
+    },
+    {
+      "id": "8d9f2ae38e925ee4e04acb0fd3a02cc9",
+      "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+      "source": "爱范儿",
+      "time": "2026-12-14T08:05:14.000Z",
+      "url": "https://www.ifanr.com/1700917?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "LibTV上线AI视频模型竞技场LibTV Arena并公布首期榜单，组织200位影视广告动漫创作者以隐藏模型身份盲测8大模型。"
+    },
+    {
+      "id": "6dc4c124076352c7ab5a27a55243525b",
+      "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+      "source": "IT之家",
+      "time": "2026-12-14T08:03:55.000Z",
+      "url": "https://www.ithome.com/1/041/580.htm",
+      "digest": "Arena第50周大模型榜更新，OpenAI GPT-6.3 Astra首秀登顶前端开发榜，MiniMax M4首秀列第13名。"
+    },
+    {
+      "id": "dbcbb5830ca6a40af7448c21340a83ac",
+      "title": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略",
+      "source": "IT之家",
+      "time": "2026-12-14T07:55:40.000Z",
+      "url": "https://www.ithome.com/1/041/573.htm",
+      "digest": "阿里云百炼平台公告，12月18日起调整DeepSeek系列模型闲忙时计费时段，扩大闲时优惠以对齐原厂策略。"
+    },
+    {
+      "id": "de445fd06aef91834f1b837257cc41ab",
+      "title": "比亚迪海狮 08 首次 OTA 升级：汽车行业首个超级 AI 智能体迪迪虾上车",
+      "source": "IT之家",
+      "time": "2026-12-14T07:26:06.000Z",
+      "url": "https://www.ithome.com/1/041/563.htm",
+      "digest": "比亚迪海狮08首次OTA升级，新增15项功能，上线汽车行业首个超级AI智能体“迪迪虾”。"
+    },
+    {
+      "id": "75927475aba21c47d65dfad071cac718",
+      "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+      "source": "雷峰网",
+      "time": "2026-12-14T06:41:00.000Z",
+      "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+      "digest": "光鉴科技发布Nova第一人称具身数据系统，采用头环、双腕环与背包形态配10路相机，同步输出RGB、深度及头手轨迹位姿数据。"
+    },
+    {
+      "id": "655968492637510c86d69cc26d98e3b5",
+      "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
+      "source": "雷峰网",
+      "time": "2026-12-14T04:35:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+      "digest": "材料物理智能引擎公司元材新界两个月内连融两轮、累计超亿元，鼎晖VGC与耀途资本领投种子+轮，资金用于跨尺度材料基础模型迭代。"
+    },
+    {
+      "id": "07c66048c5741a314b1f93163f6581f8",
+      "title": "物理AI从加速走向兑现， 德勤的关键词是\"可复制性\"",
+      "source": "雷峰网",
+      "time": "2026-12-14T04:04:00.000Z",
+      "url": "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html",
+      "digest": "德勤物理AI峰会披露仅3%企业完成物理AI整合、5%认为其正改变组织，强调行业缺乏分级与验收标准，落地多停留在POC单点。"
+    },
+    {
+      "id": "a5b54e891a4e4598d64bf4cb1d80bee0",
+      "title": "九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦",
+      "source": "雷峰网",
+      "time": "2026-12-14T01:59:00.000Z",
+      "url": "https://www.leiphone.com/category/chips/3Bd7lmv9Qjo9VLby.html",
+      "digest": "九章云极DataCanvas参展迪拜GITEX GLOBAL 2026，围绕主权AI与AI工厂展示可本地部署、按用量结算的智算云能力。"
+    },
+    {
+      "id": "21dcff9083e038a6330f7a7b90cefb06",
+      "title": "为什么这家新成立具身智能公司能连获产业方投资？",
+      "source": "雷峰网",
+      "time": "2026-12-14T01:46:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html",
+      "digest": "具身智能公司慧启动元获多家产业方数千万元新一轮投资，产品由具身智能体控制器与作业调度大脑构成，定位应用基础设施层。"
+    },
+    {
+      "id": "b1052e8db46a2505a620e836415997db",
+      "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+      "source": "爱范儿",
+      "time": "2026-12-14T00:01:23.000Z",
+      "url": "https://www.ifanr.com/1700774?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "早报汇总：苹果拟明年推首款智能眼镜和机器人版HomeView；华为预计今年营收首破1万亿元、昇腾发货超百万；发改委将AI就业影响列入2027年部署。"
+    },
+    {
+      "id": "fa5facb28b03c9a659bf8b755d408cc1",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "source": "量子位",
+      "time": "2026-12-13T14:40:54.000Z",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "digest": "量子位智库发布2026年度AI十大趋势，指出产业命题从获取更强智能转向组织智能以持续创造价值，并附完整报告下载链接。"
+    },
+    {
+      "id": "5d2698cb4dd0610471722f0302d25809",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "source": "量子位",
+      "time": "2026-12-13T14:35:32.000Z",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "digest": "相干科技金贻荣在MEET2027提出“双指数”概念，称量子物理提供指数级算力空间，工业制造能力再叠加一层指数。"
+    },
+    {
+      "id": "caf490d64af9b8bd859322832447c53e",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "source": "量子位",
+      "time": "2026-12-13T06:52:53.000Z",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "digest": "商汤大装置宣善明介绍异构混推方案，按请求上下文长度分级调度算力，性价比最高可达海外主流算力方案的3倍。"
+    },
+    {
+      "id": "455c8eefc648ed62675629990bb72f34",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "source": "量子位",
+      "time": "2026-12-13T06:30:06.000Z",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "digest": "OpenAI以21页论文证明π与e代数独立，推进了此前需假设沙努埃尔猜想成立的数学结论。"
+    },
+    {
+      "id": "2eb5e57d67f03672371b55672b071e1e",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "source": "量子位",
+      "time": "2026-12-13T03:54:26.000Z",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "digest": "OpenAI发布145页论文，称用全新方法证明黎曼猜想，相关材料已在GitHub及多位数学家页面公开。"
+    },
+    {
+      "id": "7e7a28d1bd0a68f748555878c93cfaac",
+      "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+      "source": "爱范儿",
+      "time": "2026-12-13T03:00:08.000Z",
+      "url": "https://www.ifanr.com/1700755?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "OpenAI在GitHub公开12篇数学预印本，宣称证明黎曼猜想、abc猜想等难题，其开源数学库已积累748篇手稿、379个结果家族。"
+    },
+    {
+      "id": "b6163dd0a4bc9c058e5cd0727eba0806",
+      "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+      "source": "雷峰网",
+      "time": "2026-12-12T13:49:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+      "digest": "金山办公7月推出组织级AI办公智能体WPS Comate，CEO章庆元称企业更关注降本增收，公司正探索AI办公的To B付费与服务模式。"
+    },
+    {
+      "id": "40524e945e20fd3f88ac72474c9d7632",
+      "title": "《中国机械工业发展史》发布，徐工集团获“突出贡献单位”",
+      "source": "智能制造网",
+      "time": "2026-12-12T10:26:34.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198594.html",
+      "digest": "中国机械工业联合会与机械工业出版社11月27日发布《中国机械工业发展史》，徐工集团获评“突出贡献单位”。"
+    },
+    {
+      "id": "3b28aeac08e1fe5c4519e43f59b28fb9",
+      "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+      "source": "雷峰网",
+      "time": "2026-12-12T06:02:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+      "digest": "2026年度ATEC科技精英赛在香港开幕，20支全球高校及具身企业队伍参赛，比拼机器人山地越野、垃圾拾取分类与越障，蚂蚁集团等出席。"
+    },
+    {
+      "id": "3840fcab4169d3d3a87a12384b4308bf",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "source": "量子位",
+      "time": "2026-12-12T04:21:43.000Z",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "digest": "酷哇科技在MEET2027指出通用大模型之外机器人还需“养成”物理直觉，并提及大模型近期在数学证明上的进展。"
+    },
+    {
+      "id": "8eb9e92ebfd95792cec522aa6addbfa4",
+      "title": "爆款沉淀一年半后，小米眼镜想帮 AI 看清你",
+      "source": "极客公园",
+      "time": "2026-12-11T16:37:53.000Z",
+      "url": "http://www.geekpark.net/news/375290",
+      "digest": "小米发布AI眼镜Pro，此前初代产品上市20多天售罄；IDC数据显示二季度中国智能眼镜出货量同比下滑8%，市场首现负增长。"
+    },
+    {
+      "id": "4e4d4b5764c4ecdd90bd4ab107298da0",
+      "title": "同样做人形机器人，为什么有的倒下了，有的估值却冲到600亿？",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T15:49:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30716249.html",
+      "digest": "报道对比具身智能行业现状：11月赛道融资67.2亿元不足6月峰值两成，而智元等头部企业估值仍走高。"
+    },
+    {
+      "id": "8bb577a8faf3a73f106b7926f33f2338",
+      "title": "深海机器人企业「未来机器人」完成数亿元融资！兖矿资产战略领投……",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T14:23:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12005-30716211.html",
+      "digest": "深海机器人企业山东未来机器人完成数亿元融资，兖矿资本旗下上海兖矿资产战略领投，用于全电驱动深海装备研发。"
+    },
+    {
+      "id": "c48b9ffb1fcb9c85ae2cc4758f669f8f",
+      "title": "前Oracle、IBM资深专家创办，聚焦具身智能场景公司「快际新云」完成千万级Pre-A轮融资！",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T14:19:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12005-30716207.html",
+      "digest": "快际新云（青岛）完成千万级Pre-A轮融资，获青岛市属国企战略增资，用于具身智能解决方案研发与产业化。"
+    },
+    {
+      "id": "a066a9956fae66b20897e1aff6ed2cb7",
+      "title": "第26赛季Robotex世界机器人大赛全球总决赛，斯坦星球战队斩获14项国际大奖，载誉而归",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T14:17:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30716213.html",
+      "digest": "第26赛季Robotex世界机器人大赛全球总决赛在韩国仁川举行，斯坦星球战队代表中国获14项国际大奖。"
+    },
+    {
+      "id": "9b534e71b783d8ff11aeb60cf0e4f11d",
+      "title": "杨慧：AI 的下一次提速，可能来自量子计算",
+      "source": "极客公园",
+      "time": "2026-12-11T11:44:46.000Z",
+      "url": "http://www.geekpark.net/news/375287",
+      "digest": "数耀量生创始人杨慧在极客公园创新大会提出Quantum for AI方案，用量子与经典混合计算承担AI训练采样环节，称可大幅降低算力需求。"
+    },
+    {
+      "id": "c781097760a220ec33600eea697d8309",
+      "title": "山东印发机器人三年计划：重工业大省不卷整机，卷场景",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T10:19:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8480-30716133.html",
+      "digest": "山东印发具身智能产业三年行动计划，提出突破50项核心技术、研制20款整机、打造10个标杆场景。"
+    },
+    {
+      "id": "a11a6b02bd489718691b291f50a8c281",
+      "title": "每10分钟造一台机器人，为何进厂干活的不到一成？",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T10:16:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30716131.html",
+      "digest": "报道指出人形机器人年产可达10万台、每10分钟下线一台，但约八成用于商演数采，真正进厂干活不足一成。"
+    },
+    {
+      "id": "678cc30cc3655ffc21d4c93925f2244b",
+      "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+      "source": "爱范儿",
+      "time": "2026-12-11T10:00:14.000Z",
+      "url": "https://www.ifanr.com/1700537?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "金山办公WPS以中国航展独家AI办公合作伙伴身份亮相珠海航展，用AI能力生成50人团建方案，展示办公场景落地。"
+    },
+    {
+      "id": "001f65655cfb823bd7d0d5618797a4e8",
+      "title": "具身机器人能力提升的背后，是新周期的悄然来临",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T09:43:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8500-30716118.html",
+      "digest": "OFweek机器人指出，具身智能机器人已能奔跑、在冰面舞蹈，能力持续提升，标志产业进入新进化阶段。"
+    },
+    {
+      "id": "b3bc7f7c696ee0baa636017091f74126",
+      "title": "冲刺A+H的珞石机器人，卡在巨头的夹缝里",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T09:28:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30716109.html",
+      "digest": "珞石机器人港股11月19日跌破38港元发行价，次日与国信证券签约转冲深交所IPO，推进A+H上市。"
+    },
+    {
+      "id": "f6314798e945a0aa13028bbc1cfb9cf8",
+      "title": "“不惧”赛道降温，2800亿梁文锋再投具身新贵",
+      "source": "OFweek机器人",
+      "time": "2026-12-11T09:24:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30716108.html",
+      "digest": "DeepSeek梁文锋近月约见多家头部机器人企业负责人，持续投资具身智能领域。"
+    }
+  ]
+}
