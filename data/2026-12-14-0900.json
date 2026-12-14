@@ -4,7 +4,7 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-12-14T10:58:54.817Z",
+  "updatedAt": "2026-12-14T14:52:29.969Z",
   "items": [
     {
       "id": "088cab68d2164dd47447310875a45e36",
@@ -39,12 +39,28 @@
       "digest": "费城农业机器人公司Burro完成3000万美元C轮融资，由Capri Ventures与Catalyst Investors领投，转型物理AI。"
     },
     {
+      "id": "78d231997b2b92c0ffdb13c0e447eb7b",
+      "title": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+      "source": "爱范儿",
+      "time": "2026-12-14T14:11:49.000Z",
+      "url": "https://www.ifanr.com/1701221?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "商汤发布多模态模型日日新 SenseNova 6.9 Flash，强化三维空间与动态影像理解，可仅凭创意用代码生成动画短片。"
+    },
+    {
       "id": "da71504bc27f7854d960e91400b5629a",
       "title": "风口游牧者贾跃亭：放弃造车，再赌机器人",
       "source": "OFweek机器人",
       "time": "2026-12-14T13:58:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30716458.html",
       "digest": "法拉第未来12月14日宣布计划整体出售整车业务及相关资产，退出整车制造，转向机器人领域。"
+    },
+    {
+      "id": "523903db99f979a848434076a13dfc92",
+      "title": "曝 OpenAI 计划在美国得州新建数据中心，地已经租到",
+      "source": "IT之家",
+      "time": "2026-12-14T13:48:17.000Z",
+      "url": "https://www.ithome.com/1/041/779.htm",
+      "digest": "OpenAI 计划在得州伊斯特兰县租地建设「Project Primrose」数据中心，至少两座、每座投资不低于 40 亿美元，拟明年夏季前开工。"
     },
     {
       "id": "32d415d3df10ef152734e83747c65d33",
@@ -61,6 +77,22 @@
       "time": "2026-12-14T13:29:26.000Z",
       "url": "https://www.gkzhan.com/news/detail/198591.html",
       "digest": "ABB机器人发布首款基于视觉的端到端工业级物理AI方案，将AI Robot Trainer集成至鞋服分拣自动供包模块。"
+    },
+    {
+      "id": "c2d286c642303f5565029427fcce2b22",
+      "title": "苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动",
+      "source": "IT之家",
+      "time": "2026-12-14T13:04:03.000Z",
+      "url": "https://www.ithome.com/1/041/773.htm",
+      "digest": "苹果 CEO 特努斯在柏林访谈中称每天多次使用 Siri AI，并否认苹果在 AI 领域处于被动角色。"
+    },
+    {
+      "id": "8a38ee709246351652460a8abb1570cd",
+      "title": "字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率",
+      "source": "IT之家",
+      "time": "2026-12-14T12:08:09.000Z",
+      "url": "https://www.ithome.com/1/041/766.htm",
+      "digest": "字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何与 8K 纹理分辨率，新增多视图参考生成和部件级精修。"
     },
     {
       "id": "41de5600c7ef43d13b1530b7beedec6e",
@@ -127,6 +159,22 @@
       "digest": "早报称OpenAI计划2027年推出首款AI硬件产品，高通宣布收购见臻科技，业内预期AI推理将成人形机器人发展核心。"
     },
     {
+      "id": "9dd85996076a6648c1f7af8f5b320601",
+      "title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
+      "source": "爱范儿",
+      "time": "2026-12-14T11:43:10.000Z",
+      "url": "https://www.ifanr.com/1701115?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "AI 视频创作 Agent OiiOii 上线「模型竞技场」，按短剧、电商、广告等场景对多个视频模型进行排名与实测对比。"
+    },
+    {
+      "id": "4c970faa107f043f75c1aae1c0cda74e",
+      "title": "FIA 解禁 GPU，F1 自 2028 年起允许将非 CPU 算力用于数字空气动力学开发",
+      "source": "IT之家",
+      "time": "2026-12-14T11:28:36.000Z",
+      "url": "https://www.ithome.com/1/041/761.htm",
+      "digest": "FIA 世界汽车运动理事会通过决议，自 2028 年起允许 F1 车队将 GPU 用于数字空气动力学开发，此前仅限 CPU 运行 CFD。"
+    },
+    {
       "id": "17b2fd49a6b7b490dd8ef6449ffc0cd9",
       "title": "造车12年不足20辆，机器人10个月1597台：退市边缘的贾跃亭，讲了个新故事",
       "source": "OFweek机器人",
@@ -135,12 +183,36 @@
       "digest": "法拉第未来（FFAI）收到纳斯达克退市函后交付首台工业人形机器人，标价约87万元，公告称仅为POC未进产线。"
     },
     {
+      "id": "915f4bb6943cd8f2cca12052b7b1ee42",
+      "title": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
+      "source": "IT之家",
+      "time": "2026-12-14T11:19:30.000Z",
+      "url": "https://www.ithome.com/1/041/751.htm",
+      "digest": "德国电信明日起向所有移动套餐用户推出 Magenta AI Assistant，支持 17 种语言通话实时翻译，免费至明年 6 月。"
+    },
+    {
+      "id": "527b8523821f6852b6beb4b0b4799143",
+      "title": "腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别",
+      "source": "IT之家",
+      "time": "2026-12-14T11:14:29.000Z",
+      "url": "https://www.ithome.com/1/041/750.htm",
+      "digest": "腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区识别，已上线元宝、腾讯云、TRTC 等平台。"
+    },
+    {
       "id": "279bb7c55a7358aadb6e9423535369f3",
       "title": "用互联网视频训机器人，子午线光年完成亿元级融资",
       "source": "智能制造网",
       "time": "2026-12-14T10:53:05.000Z",
       "url": "https://www.gkzhan.com/news/detail/198592.html",
       "digest": "通用物理AI公司子午线光年完成亿元级种子轮融资，高瓴创投领投、红杉中国等跟投，资金用于技术迭代与商业化落地。"
+    },
+    {
+      "id": "e5b25bed256d8735d8bb076c5765e464",
+      "title": "海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景",
+      "source": "IT之家",
+      "time": "2026-12-14T10:47:19.000Z",
+      "url": "https://www.ithome.com/1/041/745.htm",
+      "digest": "海光信息发布新一代 DCU「深算四号」，采用多芯粒架构，处于客户送样与生态适配阶段，面向大模型训练与高并发云端推理。"
     },
     {
       "id": "6d22a6499ae14e958dbc84f0fdb7e0b2",
