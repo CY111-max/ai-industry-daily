@@ -4,8 +4,64 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-12-17T03:30:10.839Z",
+  "updatedAt": "2026-12-17T06:34:02.269Z",
   "items": [
+    {
+      "id": "b9049489f8c9ddfdae035b6dda651a4a",
+      "title": "逐际动力的150亿估值，压在241台机器人上",
+      "source": "OFweek机器人",
+      "time": "2026-12-17T14:08:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30717179.html",
+      "digest": "文章质疑逐际动力150亿估值，指出其营收、订单真实性及资金来源等账目不清，风险不在技术。"
+    },
+    {
+      "id": "57a23de90bf3b5fadc37c263d129455e",
+      "title": "全国具身智能产业链分析：下半场拼什么？",
+      "source": "OFweek机器人",
+      "time": "2026-12-17T14:08:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30717178.html",
+      "digest": "文章分析全国具身智能产业链竞争重心从本体制造转向数据持续供给能力。"
+    },
+    {
+      "id": "97eec8360f7258b8677b99167001d437",
+      "title": "减污降碳人工智能北京市重点实验室在京揭牌！",
+      "source": "智能制造网",
+      "time": "2026-12-17T14:04:47.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198760.html",
+      "digest": "清华大学联合首创环保集团承办的减污降碳人工智能北京市重点实验室启动，依托清华建立。"
+    },
+    {
+      "id": "b5d5574948b45cb5bab86102a5b48841",
+      "title": "全球首例！中科硅纪灵巧手智能体创吉尼斯世界纪录！",
+      "source": "智能制造网",
+      "time": "2026-12-17T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198748.html",
+      "digest": "中科硅纪完成吉尼斯挑战，多指灵巧手机器人一小时取放包装产品846次，成功率97.35%。"
+    },
+    {
+      "id": "c765b486cad2bed27bc94ab9918e4f2f",
+      "title": "福龙马携手华为云发布全新一代环卫机器人",
+      "source": "智能制造网",
+      "time": "2026-12-17T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198739.html",
+      "digest": "福龙马集团与华为云联合研制的新一代智能环卫机器人SD22正式发售，面向复杂城市环卫场景。"
+    },
+    {
+      "id": "92ae01d65468a562dae3f51ba1d0134c",
+      "title": "深度 | 太空具身智能，或将改变卫星本身",
+      "source": "智能制造网",
+      "time": "2026-12-17T11:55:18.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198752.html",
+      "digest": "文章探讨在卫星上安装机械臂实现太空碎片抓取、航天器维修等，分析太空具身智能对卫星形态的改变。"
+    },
+    {
+      "id": "220e97bc86dc8a21aa4e9a277fa4eff9",
+      "title": "大模型巨头，开始抢机器人的“脑子”了",
+      "source": "OFweek机器人",
+      "time": "2026-12-17T11:40:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30717158.html",
+      "digest": "DeepSeek三个月内三次投资具身智能赛道，包括参与宇树科技IPO战略配售及投资机器人“大脑”公司。"
+    },
     {
       "id": "75c31b601393dcd176fc570164603a21",
       "title": "早报|苹果与美光科技宣布扩大合作；福龙马携手华为云发布全新一代环卫机器人",
@@ -101,6 +157,102 @@
       "time": "2026-12-17T09:07:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30717078.html",
       "digest": "海康机器人分拆创业板IPO历时五年未果，文章回顾其自2022年启动分拆以来的资本历程与合伙人机制。"
+    },
+    {
+      "id": "7a0f5bd5ca00ca54802fc0c01ac16075",
+      "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+      "source": "爱范儿",
+      "time": "2026-12-17T06:16:15.000Z",
+      "url": "https://www.ifanr.com/1702191?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "加州警方追回被盗英伟达芯片，零售总值超2亿美元，并阻止第三批被盗；两名嫌疑人被控重罪盗窃，芯片已归还英伟达。"
+    },
+    {
+      "id": "a0b1a69403e0694c7f6ebc9610f3c9fb",
+      "title": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
+      "source": "IT之家",
+      "time": "2026-12-17T06:07:09.000Z",
+      "url": "https://www.ithome.com/1/043/366.htm",
+      "digest": "上海印发“人工智能+消费”行动方案，培育具身智能机器人消费，并将外骨骼机器人等智能康复辅具纳入以旧换新补贴范围。"
+    },
+    {
+      "id": "1a4a62f56b5549612df6059e88b82245",
+      "title": "特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片",
+      "source": "IT之家",
+      "time": "2026-12-17T06:07:07.000Z",
+      "url": "https://www.ithome.com/1/043/365.htm",
+      "digest": "特朗普称支持放松对华芯片出口管制，认为美国不卖中国也能很快造出好芯片，并称自己是自由市场主义者。"
+    },
+    {
+      "id": "f4ab979f699110e65daffea26a66d969",
+      "title": "21499 → 20699 元政府补贴开启：苹果 iPhone Duo 1T 京东直降 800 元",
+      "source": "IT之家",
+      "time": "2026-12-17T05:56:39.000Z",
+      "url": "https://www.ithome.com/1/043/348.htm",
+      "digest": "京东“超级18”大促期间，苹果iPhone Duo 1T叠加政府补贴直降800元，到手价20699元，活动限12月17日20点至18日24点。"
+    },
+    {
+      "id": "f43517046789d950c62f48be58516b08",
+      "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
+      "source": "IT之家",
+      "time": "2026-12-17T05:23:28.000Z",
+      "url": "https://www.ithome.com/1/043/340.htm",
+      "digest": "AI编程独角兽Replit以约1.1亿美元收购开源AI编程智能体Cline背后公司，涉及17人团队，人均对价约650万美元。"
+    },
+    {
+      "id": "5ecacd5595085db6b7d24b570b666f03",
+      "title": "三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应",
+      "source": "IT之家",
+      "time": "2026-12-17T04:21:45.000Z",
+      "url": "https://www.ithome.com/1/043/332.htm",
+      "digest": "三星公布AI与通用内存路线图，计划2030年前推出DDR6与LPDDR7，并警告KV Cache可能耗尽全球DRAM和NAND供应。"
+    },
+    {
+      "id": "b61007b9a3a2bdcd17daa2ef4e0c3b52",
+      "title": "影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频",
+      "source": "IT之家",
+      "time": "2026-12-17T03:56:24.000Z",
+      "url": "https://www.ithome.com/1/043/329.htm",
+      "digest": "研究员Xusheng Li借助AI检查显示器固件，发现HDCP加密密钥，涉及31个品牌303款显示器，并成功录制4K Netflix视频。"
+    },
+    {
+      "id": "e46460df3948e699f834de4ea07b54d1",
+      "title": "阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片交付",
+      "source": "IT之家",
+      "time": "2026-12-17T03:39:04.000Z",
+      "url": "https://www.ithome.com/1/043/324.htm",
+      "digest": "阿里HappyWan视频大模型上线4K与4K HDR模式，支持原生UHD和DCI 4K直出，鲸锐AI平台同步首发接入，面向影视与广告场景。"
+    },
+    {
+      "id": "532852561fc4518c82ed55d0dc05e19e",
+      "title": "投稿前夜险些撤稿，十年后获时间检验奖：AI对齐为何绕不开算法公平？| NeurIPS 2026",
+      "source": "雷峰网",
+      "time": "2026-12-17T03:30:00.000Z",
+      "url": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html",
+      "digest": "NeurIPS 2026将时间检验奖授予2016年论文《Equality of Opportunity in Supervised Learning》，该文提出"
+    },
+    {
+      "id": "58075e67615b6797b77ed83bd92b0cce",
+      "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+      "source": "IT之家",
+      "time": "2026-12-17T03:26:49.000Z",
+      "url": "https://www.ithome.com/1/043/322.htm",
+      "digest": "市场监管总局发布《机器人产品标识码》国家标准，采用20位字符编码，2027年2月1日实施，用于机器人质量追溯与安全监管。"
+    },
+    {
+      "id": "8613d973ef8c508e2c91147218f562ed",
+      "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+      "source": "IT之家",
+      "time": "2026-12-17T03:20:55.000Z",
+      "url": "https://www.ithome.com/1/043/311.htm",
+      "digest": "Meta的AI智能体Muse开始向智能眼镜推送测试版，面向美国用户，支持语音唤醒、自定义名称及访问第三方服务连接器。"
+    },
+    {
+      "id": "01884d3a1d3e2cb6b119953fada6a39e",
+      "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+      "source": "雷峰网",
+      "time": "2026-12-17T03:14:00.000Z",
+      "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+      "digest": "OpenAI发布Skydive，将ChatGPT电脑操作能力带入实时交互；开发者已尝试接入双臂、人形机器人测试抓取等任务，引发RUA与VLA路线讨论。"
     },
     {
       "id": "4a4fbb6b381dae9b8ebd5b2bc52aea76",
@@ -285,6 +437,14 @@
       "time": "2026-12-16T14:38:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30716999.html",
       "digest": "上海电气12月14日公告拟以2.25亿元向控股股东旗下企业转让新兴资产，使机器人业务出表。"
+    },
+    {
+      "id": "c39384a1fcd1d8ac84455723133e8181",
+      "title": "中国重卡“驶”入印尼：三方共建工厂投产！",
+      "source": "智能制造网",
+      "time": "2026-12-16T14:36:26.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198762.html",
+      "digest": "广新控股、北汽福田、青山实业三方共建的印尼首个新能源重卡工厂投产，首台新能源重卡下线。"
     },
     {
       "id": "c5f42f0e7e67cf059f164f1cb3b736da",
@@ -791,12 +951,28 @@
       "digest": "豪威集团拟以约84.29亿元现金收购镭芯光电99.1671%股份，交易完成后镭芯光电将纳入合并报表，补链AI光互联。"
     },
     {
+      "id": "b1a8fedde3470b9c4525c505261be071",
+      "title": "“两个中心”挂牌运行：太空安全正成为太空经济的基础设施",
+      "source": "智能制造网",
+      "time": "2026-12-10T11:23:40.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198763.html",
+      "digest": "国家太空安全应急处置控制中心和国家空间目标监视中心挂牌运行，承担太空活动安全监管与目标监视。"
+    },
+    {
       "id": "54f41913786c58119dd181814ddd40e1",
       "title": "早报|Apple智能登陆中国；谷歌推出Gemini Agent智能体",
       "source": "智能制造网",
       "time": "2026-12-10T11:18:19.000Z",
       "url": "https://www.gkzhan.com/news/detail/198633.html",
       "digest": "Apple智能在中国上线，用户可通过Siri调用千问处理照片、文档及写作任务，覆盖iPhone、iPad与Mac。"
+    },
+    {
+      "id": "5426a68a2182a8e8b6b7c69113acfdcd",
+      "title": "工业经济平稳增长 高端制造支撑明显",
+      "source": "智能制造网",
+      "time": "2026-11-28T09:57:53.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198755.html",
+      "digest": "11月全国规模以上工业生产总体平稳，装备制造、高技术制造等高端制造支撑明显，工业出口高速增长。"
     },
     {
       "id": "00485bca07c61315f91c165a69c5d62f",
@@ -813,6 +989,14 @@
       "time": "2026-11-05T13:25:21.000Z",
       "url": "https://www.gkzhan.com/news/detail/198716.html",
       "digest": "上海市经信委公示2026年度上海市先进级智能工厂拟入选名单，经各区推荐、材料初评、答辩评审等程序产生。"
+    },
+    {
+      "id": "0d75fa78cf6fd21857c9b6851bc5fdfc",
+      "title": "边缘数据中心发展趋势：分布式部署如何重塑网络与基础设施",
+      "source": "智能制造网",
+      "time": "2024-08-19T09:44:30.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198667.html",
+      "digest": "文章分析AI、物联网和实时数据分析推动边缘数据中心分布式部署，重塑工业制造等场景的基础设施架构。"
     }
   ]
 }
