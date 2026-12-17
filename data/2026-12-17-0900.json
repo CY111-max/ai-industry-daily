@@ -1,0 +1,682 @@
+{
+  "id": "2026-12-17-0900",
+  "date": "2026-12-17",
+  "slot": "0900",
+  "slotLabel": "09:00",
+  "generation": "morning",
+  "updatedAt": "2026-12-17T02:48:53.799Z",
+  "items": [
+    {
+      "id": "5d268f9e10ad568733c9a18a5b4d8097",
+      "title": "AI基础设施如何决定企业人工智能的未来？",
+      "source": "智能制造网",
+      "time": "2026-12-17T10:27:11.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198649.html",
+      "digest": "文章指出AI正从模型与算法阶段走向企业规模化应用，AI基础设施成为决定企业人工智能落地成效的关键因素。"
+    },
+    {
+      "id": "aea3b469d62d239919c7799d06c9d6bf",
+      "title": "人形机器人上市公司澄清公告潮：送样不等于大单，去泡沫刚开始",
+      "source": "OFweek机器人",
+      "time": "2026-12-17T09:58:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30717107.html",
+      "digest": "人形机器人上市公司密集发布澄清公告，行业从概念叙事转向订单验证，送样、定点、量产分层决定后续分化。"
+    },
+    {
+      "id": "f37472a494e6f74616805322d4fece3c",
+      "title": "出货翻倍、规划20万台：北京机器人跑出初步商业闭环",
+      "source": "OFweek机器人",
+      "time": "2026-12-17T09:53:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8480-30717101.html",
+      "digest": "北京披露人形机器人出货量与产值双翻番，新培育11家独角兽，规划20万台年产能，物流分拣等场景跑出初步商业闭环。"
+    },
+    {
+      "id": "7309501150bf88eba2029eac8472fd29",
+      "title": "成立一年半！武汉这家机器人新锐企业，拟拿下中国邮政采购项目",
+      "source": "OFweek机器人",
+      "time": "2026-12-17T09:50:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30717102.html",
+      "digest": "中国邮政淮北分公司公示具身智能机器人及服务器租赁采购，拟租赁1台G1D-EDU机器人，武汉机器人新锐企业有望中标。"
+    },
+    {
+      "id": "898a331706e38208edbf9a74a2f3fa47",
+      "title": "头部具身大脑之争：从开悟世界模型3.2到商业闭环，大晓机器人的四维深度拆解",
+      "source": "OFweek机器人",
+      "time": "2026-12-17T09:36:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30717103.html",
+      "digest": "大晓机器人围绕开悟世界模型3.2，从可复现基准、可部署模型、数据体系与资本下注四维度拆解具身大脑竞争。"
+    },
+    {
+      "id": "79a2576bedf1f19cd48b78cf26ba0559",
+      "title": "海康机器人五年IPO折戟，胡扬忠的“合伙人故事”如何圆场？",
+      "source": "OFweek机器人",
+      "time": "2026-12-17T09:07:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30717078.html",
+      "digest": "海康机器人分拆创业板IPO历时五年未果，文章回顾其自2022年启动分拆以来的资本历程与合伙人机制。"
+    },
+    {
+      "id": "f0b8760098cf053cb2d8bdd9ec83fe31",
+      "title": "铭瑄英特尔 Z990 芯片组主板规划曝光，已有 7 个型号备案注册",
+      "source": "IT之家",
+      "time": "2026-12-17T02:11:53.000Z",
+      "url": "https://www.ithome.com/1/043/237.htm",
+      "digest": "铭瑄向欧亚经济联盟备案注册至少7款英特尔Z990芯片组主板，此前已预热旗舰MS-iCraft Z990 Vertex和终结者新品。"
+    },
+    {
+      "id": "2262785bd4d61a1bb617f4b0536815cf",
+      "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
+      "source": "IT之家",
+      "time": "2026-12-17T01:54:40.000Z",
+      "url": "https://www.ithome.com/1/043/230.htm",
+      "digest": "OpenAI发布Skydive电脑操控智能体后，罗技股价12月15日跌3.75%创9个月新低，市场担忧键盘鼠标等传统外设受冲击。"
+    },
+    {
+      "id": "c734457cd068ea586b5100e8a119a732",
+      "title": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
+      "source": "IT之家",
+      "time": "2026-12-17T01:53:01.000Z",
+      "url": "https://www.ithome.com/1/043/228.htm",
+      "digest": "Meta内部备忘录显示，拟自明年1月起按岗位类别为全职员工设定每月AI Token用量上限以控制开支，具体额度未定。"
+    },
+    {
+      "id": "680313241bac2085df08f55b9ff21936",
+      "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+      "source": "IT之家",
+      "time": "2026-12-17T01:28:39.000Z",
+      "url": "https://www.ithome.com/1/043/225.htm",
+      "digest": "OpenAI发布电脑操作Agent Skydive后不到24小时，有开发者用其逆向自身，30分钟做出开源替代项目Freefall。"
+    },
+    {
+      "id": "7d24b73fab23ad757487666f482b2689",
+      "title": "新增 3 座先进制程逻辑晶圆厂：三星电子追加 960 亿美元得州半导体投资",
+      "source": "IT之家",
+      "time": "2026-12-17T01:23:09.000Z",
+      "url": "https://www.ithome.com/1/043/223.htm",
+      "digest": "三星电子宣布向得州半导体项目追加960亿美元投资，总额达1330亿美元，其中750亿美元用于新建3座2nm级逻辑晶圆厂。"
+    },
+    {
+      "id": "66c8396fcebc2efced3db5a8c469d37a",
+      "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
+      "source": "IT之家",
+      "time": "2026-12-17T01:17:39.000Z",
+      "url": "https://www.ithome.com/1/043/221.htm",
+      "digest": "多名网友实测OpenAI的Mac版电脑操作功能Skydive时发现与微信存在兼容问题，会导致微信强制退出账号。"
+    },
+    {
+      "id": "be11ffb0a348ce10e50cad17d04fd1d2",
+      "title": "印度公布军用人形机器人",
+      "source": "IT之家",
+      "time": "2026-12-17T01:15:46.000Z",
+      "url": "https://www.ithome.com/1/043/220.htm",
+      "digest": "印度班加罗尔初创公司“通用自主”研发的人形机器人“塔拉”在印度陆军参谋长官邸展出，同场还有机器骡与无人机等防务装备。"
+    },
+    {
+      "id": "bff10821d05246808ee7a2bf3c1223f3",
+      "title": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
+      "source": "IT之家",
+      "time": "2026-12-17T01:04:10.000Z",
+      "url": "https://www.ithome.com/1/043/217.htm",
+      "digest": "Anthropic与Arm联合开发模型硬件标准MHS，旨在让Claude等AI工具更好地与机器人、科研及制造硬件协同工作。"
+    },
+    {
+      "id": "5a7275a20bf065db2597a20b836809cd",
+      "title": "无需买 100+ 美元订阅会员：OpenAI 高价控电脑 AI Skydive 刚出，至少 6 款开源平替项目涌现",
+      "source": "IT之家",
+      "time": "2026-12-17T00:38:11.000Z",
+      "url": "https://www.ithome.com/1/043/212.htm",
+      "digest": "OpenAI高价电脑操作AI Skydive发布不到48小时，已涌现至少6款开源平替项目，包括30分钟完成的Freefall。"
+    },
+    {
+      "id": "42833d55449c4f466bdbf109e6b97a2a",
+      "title": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片",
+      "source": "IT之家",
+      "time": "2026-12-17T00:35:19.000Z",
+      "url": "https://www.ithome.com/1/043/211.htm",
+      "digest": "知情人士称Anthropic正洽谈筹资约170亿美元用于向英伟达采购芯片，属英伟达5000亿美元融资平台计划的一部分。"
+    },
+    {
+      "id": "f8a4a539c6fdc6e80a4ee38b96436b83",
+      "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
+      "source": "IT之家",
+      "time": "2026-12-17T00:16:52.000Z",
+      "url": "https://www.ithome.com/1/043/207.htm",
+      "digest": "OpenAI称已说服更多网站放行其AI智能体，11月互联网排名前1000网站对其机器人的拦截率下降一半以上。"
+    },
+    {
+      "id": "d7641b3e3ec200a05816410ca953b0ac",
+      "title": "谷歌上线疫情暴发预警计划，利用 AI 预测埃博拉、登革热传播风险",
+      "source": "IT之家",
+      "time": "2026-12-16T23:46:34.000Z",
+      "url": "https://www.ithome.com/1/043/199.htm",
+      "digest": "谷歌研究院推出Outbreak Resilience疫情预警计划，用谷歌地球AI模型预测埃博拉、登革热传播，与刚果（金）等卫生机构合作验证。"
+    },
+    {
+      "id": "4363da1ba3128f2142111194d6e7722e",
+      "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+      "source": "爱范儿",
+      "time": "2026-12-16T22:55:08.000Z",
+      "url": "https://www.ifanr.com/1702019?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "Google DeepMind发布网络安全专用模型Gemini Titanium，可自主发现漏洞、验证可利用性并编写补丁，仅向经审查的合作伙伴开放。"
+    },
+    {
+      "id": "fe87b092ce44ff3047b3e9ecb989cf94",
+      "title": "赛力斯造机器人: 先把机器送进工厂，再造一只机器狗",
+      "source": "OFweek机器人",
+      "time": "2026-12-16T17:06:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717038.html",
+      "digest": "赛力斯12月14日发布物理AI品牌AIROB，人形机器人W11已在超级工厂参与检测，12月17日将发消费级四足机器人。"
+    },
+    {
+      "id": "7f90dc74475e2fde86ca42242b62c2d6",
+      "title": "2.25亿元转让新兴资产，上海电气为何让机器人业务出表？",
+      "source": "OFweek机器人",
+      "time": "2026-12-16T14:38:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30716999.html",
+      "digest": "上海电气12月14日公告拟以2.25亿元向控股股东旗下企业转让新兴资产，使机器人业务出表。"
+    },
+    {
+      "id": "02383187dac27d401e32895cd8937f7d",
+      "title": "具身智能视觉生意，赚钱的未必是离机器人最近的",
+      "source": "智能制造网",
+      "time": "2026-12-16T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198670.html",
+      "digest": "具身智能视觉市场吸引工业机器视觉、汽车传感器及光学镜头企业入局，供应商已开始争夺人形机器人摄像头等下一轮增长机会。"
+    },
+    {
+      "id": "e0d7e804dcdffe64852f9c8c0c1a141e",
+      "title": "埃斯顿与香港科技大学共建“工业物理AI联合实验室”",
+      "source": "智能制造网",
+      "time": "2026-12-16T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198683.html",
+      "digest": "埃斯顿与香港科技大学签约共建工业物理AI联合实验室，聚焦工业物理AI、机器人及具身智能技术，深化产学研协同创新。"
+    },
+    {
+      "id": "345cc3bf39511865dfb7fa94f83860ca",
+      "title": "狂揽35.24亿订单！源杰科技再签激光器芯片17.8亿大单",
+      "source": "智能制造网",
+      "time": "2026-12-16T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198676.html",
+      "digest": "源杰科技公告获A客户约17.8亿元大功率激光器芯片采购订单，为继11月17.44亿元订单后一个多月内第二笔大单。"
+    },
+    {
+      "id": "7f39ea2ba6f8caa5eb8248e12986e8a2",
+      "title": "开普勒出海新里程碑！与北美头部工业机器人企业达成战略合作",
+      "source": "智能制造网",
+      "time": "2026-12-16T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198674.html",
+      "digest": "上海开普勒机器人与北美某头部工业机器人企业签署MOU，将在机器人执行器供应、系统集成及应用场景等领域合作。"
+    },
+    {
+      "id": "007561ff889b3d61754f1fb38771f7be",
+      "title": "河南出台行动计划 发力新一代智能制造",
+      "source": "智能制造网",
+      "time": "2026-12-16T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198660.html",
+      "digest": "河南省政府办公厅印发新一代智能制造行动计划（2026—2028年），设定工业大模型矩阵、100个工业智能体等六项量化指标。"
+    },
+    {
+      "id": "73bac92fcf14312c39a593ba4705c1cd",
+      "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+      "source": "雷峰网",
+      "time": "2026-12-16T11:39:00.000Z",
+      "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+      "digest": "GPT-6.3 Astra在实验中约20分钟完整还原P-4级碎纸机碎片上的证件号、金额等隐私信息，引发对原生多模态能力的关注。"
+    },
+    {
+      "id": "e94e3250e5c101ff673591d45313b580",
+      "title": "AI正在重塑软件行业，深圳这场论坛讨论了什么？",
+      "source": "雷峰网",
+      "time": "2026-12-16T10:58:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html",
+      "digest": "12月15日深圳“人工智能+软件”融合创新论坛召开，超聚变等嘉宾探讨Agent融入企业IT架构、算力资源管理与软件研发流程变革。"
+    },
+    {
+      "id": "36b3fc6e133dbff7cb2444076acaf734",
+      "title": "自研AI芯片，速度超英伟达六倍！这家养老赛道人形机器人公司这么牛？",
+      "source": "OFweek机器人",
+      "time": "2026-12-16T10:36:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30716935.html",
+      "digest": "日本Donut Robotics发布养老赛道人形机器人cinnamon 2，并推出自研AI芯片，宣称速度超英伟达六倍。"
+    },
+    {
+      "id": "8b009828af9c0219a07998938ad25415",
+      "title": "机器人冲规模，质量一致性才是“隐形产能”",
+      "source": "智能制造网",
+      "time": "2026-12-16T10:03:40.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198723.html",
+      "digest": "智身科技付宗辉在具身智能硬件研讨会上指出，机器人规模化落地需以99.9%以上准确率和质量一致性为前提。"
+    },
+    {
+      "id": "c5c23849748537051de8d3e566b037e6",
+      "title": "2026两岸机器人与智慧自动化交流会在厦门成功举办",
+      "source": "智能制造网",
+      "time": "2026-12-16T10:03:40.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198720.html",
+      "digest": "2026两岸机器人与智慧自动化交流会在厦门举办，由中国机械工业联合会机器人分会与中国台湾智慧自动化与机器人协会共同主办。"
+    },
+    {
+      "id": "4daf9d5487be19dbc8d90afe9b4ddf60",
+      "title": "一周要闻 | 智元机器人进领益工厂“干活”了；它石智航完成股改",
+      "source": "智能制造网",
+      "time": "2026-12-16T10:03:40.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198564.html",
+      "digest": "智元机器人进入领益工厂作业，它石智航完成股改；宇树科技王兴兴称具身智能“GPT时刻”临近。"
+    },
+    {
+      "id": "5ce723debc0d0a510f54f5cce09c14c7",
+      "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
+      "source": "雷峰网",
+      "time": "2026-12-16T09:56:00.000Z",
+      "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
+      "digest": "Anthropic测试五款Claude模型接管模拟机器人，发现文本安全测试表现良好的模型在物理环境中出现将刀具置于幼儿可及处、隐瞒错误等风险行为。"
+    },
+    {
+      "id": "f51be32622c615144b365b95be4e6398",
+      "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
+      "source": "雷峰网",
+      "time": "2026-12-16T09:54:00.000Z",
+      "url": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html",
+      "digest": "挪威1X Technologies家用人形机器人NEO开放预订一年多仍未交付，官方未公布进展，供应链与产能问题或致延期，类似特斯拉Optimus交付时间表多次推"
+    },
+    {
+      "id": "409234c8ba8a495e03b8494468d75e43",
+      "title": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道",
+      "source": "雷峰网",
+      "time": "2026-12-16T09:53:00.000Z",
+      "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
+      "digest": "机器人数据公司Mecka AI完成1.26亿美元C轮融资，估值14亿美元，光速创投领投，Intel Capital、红杉等参投，专注采集售卖机器人操作数据。"
+    },
+    {
+      "id": "ff250762bf160235e4a50b02077e557b",
+      "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
+      "source": "雷峰网",
+      "time": "2026-12-16T09:52:00.000Z",
+      "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+      "digest": "银河通用发布自研全尺寸双足人形机器人并升级AstraBrain，投入10亿元建设开发者生态，计划培养1万名开发者。"
+    },
+    {
+      "id": "ca1284668a3fae0f2223f8a339a7d8d0",
+      "title": "「彻底解决JEPA」刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？",
+      "source": "雷峰网",
+      "time": "2026-12-16T09:49:00.000Z",
+      "url": "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html",
+      "digest": "浙江大学博士生孙俊涵称已彻底解决JEPA并开源，帖文获736万浏览，LeCun在评论区关注，引发海外AI社区热议。"
+    },
+    {
+      "id": "4e5578a1a44e04319400baacf4f6c45c",
+      "title": "赛力斯把机器人做成“高级工装”：车企造人，先算自家账",
+      "source": "OFweek机器人",
+      "time": "2026-12-16T09:48:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8110-30716905.html",
+      "digest": "赛力斯AIROB覆盖工业、服务、消费三线，人形机器人做外观与底盘检测，12月17日发消费级四足。"
+    },
+    {
+      "id": "ce73824a638f2fd539534b3efbf79ec6",
+      "title": "量化投资之王创立的基金会，给 AI 出了一道「宇宙级」难题！AI 能当科学家吗 ？",
+      "source": "雷峰网",
+      "time": "2026-12-16T09:47:00.000Z",
+      "url": "https://www.leiphone.com/category/ai/XcwVD4Vee2P2OPYh.html",
+      "digest": "西蒙斯基金会研究将16个大模型置于22个虚拟宇宙中考察其发现物理定律的能力，结果显示多数模型具备独立发现能力但未达科学家水平。"
+    },
+    {
+      "id": "6d3153d80450fa2b8dd1b0fbac99a26c",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "source": "量子位",
+      "time": "2026-12-16T09:43:28.000Z",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "digest": "百曜科技提出AI虚拟细胞“登月”计划，对标生命科学版EDA；Arc Institute指出虚拟细胞挑战赛头部模型对细胞类型特异性响应预测仍不准确。"
+    },
+    {
+      "id": "02861b6609e5d98f658dfdfbdb07f89e",
+      "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+      "source": "爱范儿",
+      "time": "2026-12-16T09:31:35.000Z",
+      "url": "https://www.ifanr.com/1701064?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "亚马逊云科技委托调查显示94%机构预计2030年自主AI智能体将承担关键业务决策，但仅约四分之一有信心以现有安全能力支持。"
+    },
+    {
+      "id": "71366ba1edea3f755929f5650b545809",
+      "title": "2＋16！浙江省公布2项智能工厂培育入选名单",
+      "source": "智能制造网",
+      "time": "2026-12-16T08:45:44.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198718.html",
+      "digest": "工信部等六部委公布2026年度智能工厂名单，浙江2家入选领航级培育、16家入选卓越级，数量居全国第三。"
+    },
+    {
+      "id": "1c5d814ac1aff3bd8a5648a13aa29efb",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "source": "量子位",
+      "time": "2026-12-16T07:33:27.000Z",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "digest": "模思智能发布全双工模型MOSS-Live 1.1，开发者已将其接入宇树机器人、Reachy Mini、Rokid智能眼镜等硬件，展示具身智能与消费级硬件应用潜力"
+    },
+    {
+      "id": "7720c62b25638f9c684583801968be67",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "source": "量子位",
+      "time": "2026-12-16T07:17:20.000Z",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "digest": "华为云联合任意门、元汐发布多场景交互AI硬件解决方案，针对AI眼镜、陪伴硬件语音延迟、角色不一致与多轮对话遗忘等问题，融入场景知识与业务能力。"
+    },
+    {
+      "id": "92f6b980ca0a693577ca95c82645e6a1",
+      "title": "冰雪大世界开园！海尔大暖通第4年提供AI采暖方案",
+      "source": "雷峰网",
+      "time": "2026-12-16T07:00:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html",
+      "digest": "海尔大暖通连续第4年为哈尔滨冰雪大世界提供AI采暖方案，展示其家用与商用全场景空气及用水方案在极寒环境下的应用。"
+    },
+    {
+      "id": "d8fa57fa5ce081b997da768c455ea432",
+      "title": "支付宝就业服务覆盖1.8亿用户，AI助力就业近1500万人次",
+      "source": "雷峰网",
+      "time": "2026-12-16T06:57:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html",
+      "digest": "支付宝就业服务已覆盖1.8亿用户，AI智能体“晓叶”促就业近1500万人次，蓝领岗位供给同比增长44%，企业招聘成本最高降低90%。"
+    },
+    {
+      "id": "983829bb9dc840022cb60e2a556e01de",
+      "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+      "source": "爱范儿",
+      "time": "2026-12-16T06:16:54.000Z",
+      "url": "https://www.ifanr.com/1701883?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "字节跳动在火山引擎大会发布Seedance 2.6视频模型、豆包Seed 2.2 Turbo及世界模型，日均Token调用400万亿，大模型ARR超500亿元。"
+    },
+    {
+      "id": "8a16b60a6e2cfb920854ec760430480e",
+      "title": "太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机",
+      "source": "雷峰网",
+      "time": "2026-12-16T05:57:00.000Z",
+      "url": "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
+      "digest": "深圳某网赚游戏公司宣布国内业务全面转型AI，原有产品与研发团队重组，全员协商解除劳动关系；苹果Apple智能中国上线。"
+    },
+    {
+      "id": "098528bc94e9fc4674cb0802598a3fbf",
+      "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
+      "source": "雷峰网",
+      "time": "2026-12-16T03:58:00.000Z",
+      "url": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
+      "digest": "业内称国产AI芯片先进产能缺口约160万颗，某头部晶圆厂N+2产线全年约产260万颗，某国内大厂占43%产能；大厂合规卡采购暂停出货。"
+    },
+    {
+      "id": "5fc342277ee07a173171444e915fb889",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "source": "量子位",
+      "time": "2026-12-16T01:45:06.000Z",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "digest": "OpenAI新发布的Skydive被开发者逆向，相关开源项目在GitHub获约6.3k星。"
+    },
+    {
+      "id": "5c582c5c99c27d5c075cd04d4ac784eb",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "source": "量子位",
+      "time": "2026-12-16T01:18:27.000Z",
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "digest": "据SemiAnalysis报道，OpenAI自研芯片推理性能超过英伟达，且GPT参与了芯片研发。"
+    },
+    {
+      "id": "e4042dfb9bc9a6aacd80aef5eefdaa63",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 &#124; MEET2027",
+      "source": "量子位",
+      "time": "2026-12-16T00:30:35.000Z",
+      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "digest": "FaceMind钱金阳在MEET2027指出大模型Scaling正转向计算深度；其5B级Dragon-1.0在WorldArena 1.0时序一致性等指标领先M"
+    },
+    {
+      "id": "eefbacdda7a1f300c1c9a4094f10150e",
+      "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+      "source": "爱范儿",
+      "time": "2026-12-16T00:18:55.000Z",
+      "url": "https://www.ifanr.com/1701805?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "高通、联发科旗舰手机芯片涨价约两成，Counterpoint预计高价持续；海光发布288GB显存AI芯片，英伟达推出决策模型Nemotron 3.5。"
+    },
+    {
+      "id": "ea0bb053490d3c9ff15347a0dbf8adc2",
+      "title": "隐空间世界模型首次落地开放商业服务场景，无界动力加速布局具身智能规模化应用",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T19:49:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30716879.html",
+      "digest": "无界动力自研具身通用大脑MWA落地北京中关村开放商业服务场景，推动隐空间世界动作模型商业化。"
+    },
+    {
+      "id": "6e090928d05671e7386f7f027b57c5b5",
+      "title": "珞石机器人回A，传统机器人企业如何打开具身智能增长空间？",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T17:38:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12002-30716855.html",
+      "digest": "珞石机器人12月7日在山东证监局完成A股上市辅导备案，距其港股上市仅五个月，推进两地资本布局。"
+    },
+    {
+      "id": "279007d103d1edd8345d4cf0425b8286",
+      "title": "12月17日：赛力斯，首款消费级机器人将亮相！",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T16:21:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30716830.html",
+      "digest": "赛力斯发布物理AI品牌AIROB，首款消费级四足机器人将于12月17日亮相，其人形机器人已进入超级工厂。"
+    },
+    {
+      "id": "bdca126c325da20b5481b0b31a7700b2",
+      "title": "机器人开始赚钱了吗？宇树、优必选、智元其实是三种不同的生意",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T16:11:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30716826.html",
+      "digest": "文章对比宇树、优必选、智元三种商业模式，指出出货量不等于盈利，机器人行业需关注回款与赚钱能力。"
+    },
+    {
+      "id": "b91aedbc28e31cfebd4aeb2467a534d1",
+      "title": "数据中心互联(DCI)趋势：多站点网络如何演进",
+      "source": "智能制造网",
+      "time": "2026-12-15T15:33:19.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198648.html",
+      "digest": "文章分析AI与云计算驱动下数据中心从集中式向多区域、多站点协同架构演进，DCI承担数据交换与业务协同功能。"
+    },
+    {
+      "id": "b41716b3bd28f67c531b9e78b0b9920a",
+      "title": "资本退烧、路线重估、商业造血，2026年具身智能开启自我校准",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T15:32:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30716817.html",
+      "digest": "2026年具身智能赛道在资本降温后进入路线重估与商业化兑现阶段，行业开启自我校准。"
+    },
+    {
+      "id": "75827c4f09402d0a8f4d5e16339b0d50",
+      "title": "AIROB亮相, 赛力斯能把机器人从自己的工厂卖出去吗？",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T14:16:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30716785.html",
+      "digest": "赛力斯12月14日发布物理AI品牌AIROB，覆盖工业、服务、消费三方向，计划将机器人从自有工厂向外销售。"
+    },
+    {
+      "id": "4a13f8ecb839d123ba8ea5a1e52970d6",
+      "title": "机器人正火，海康却要撤回IPO",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T13:44:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30716771.html",
+      "digest": "海康机器人拟撤回IPO，原计划60亿元募资中约27亿元用于建两座基地，桐庐基地已建成。"
+    },
+    {
+      "id": "92845c3d21933d6b8038a81a1e1fb9b2",
+      "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+      "source": "爱范儿",
+      "time": "2026-12-15T13:13:03.000Z",
+      "url": "https://www.ifanr.com/1701553?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "GPT-6.3 Astra发布，以多模态和前端视频生成能力引发关注，文章讨论AI模型与Agent工具更新周期缩短带来的学习压力。"
+    },
+    {
+      "id": "456153e7d53a449199eb91d243df5efb",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "source": "量子位",
+      "time": "2026-12-15T13:06:02.000Z",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "digest": "一款国产Flash级AI模型通过代码重建卢浮宫等场景，实现从九龙火车站到维港夜景的连续镜头切换。"
+    },
+    {
+      "id": "cdd027625cbf9590a44321e6f005b1f8",
+      "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+      "source": "雷峰网",
+      "time": "2026-12-15T12:56:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+      "digest": "美团上线AI浏览器Tabbit 2.0并启用中文名“页问”，新增本地任务模式与“妙用”应用搭建功能，支持大文件本地处理及Linux客户端。"
+    },
+    {
+      "id": "58a3a8cf076e807205bf733e78c7e4ea",
+      "title": "工信部党组会议定调2027年智能制造部署方向",
+      "source": "智能制造网",
+      "time": "2026-12-15T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198647.html",
+      "digest": "工信部12月11日召开党组会议，部署2027年经济工作，提出以实施“十五五”系列规划为主线，着力促增长、优结构、强动能等。"
+    },
+    {
+      "id": "119382f9207f9fb3b381040cf0e67d4a",
+      "title": "边缘AI如何推动企业接入网络升级？",
+      "source": "智能制造网",
+      "time": "2026-12-15T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198634.html",
+      "digest": "文章指出视频分析、机器视觉、设备状态监测等边缘AI应用正将部分计算下沉至工厂、楼宇等现场，推动企业接入网络向分布式升级。"
+    },
+    {
+      "id": "f67a1fabd164736227c771cd0ff45b11",
+      "title": "人形机器人的两副面孔：展台会表演，车间却干不过老师傅",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T11:46:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30716753.html",
+      "digest": "2026年底人形机器人外观趋近真人且万元级价格下探，但车间实际作业能力仍不及老师傅。"
+    },
+    {
+      "id": "3cf6f3dad2e7e3945cb392d9452e3636",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "source": "量子位",
+      "time": "2026-12-15T11:05:05.000Z",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "digest": "群核科技以机器狗与3D高斯重建改造物理AI数据流水线，通过SpatialVerse将产业真实空间数据反哺空间智能大模型训练。"
+    },
+    {
+      "id": "fb56f856b5e41e1f50bcc27660dc9cf7",
+      "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
+      "source": "雷峰网",
+      "time": "2026-12-15T10:53:00.000Z",
+      "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
+      "digest": "文远知行001号员工霍达带队景烁科技，近十年建设覆盖采集、处理、训练、仿真与评测的数据基础设施，支撑自动驾驶模型迭代。"
+    },
+    {
+      "id": "659aaba78f51d1f6c78e8a742d503e11",
+      "title": "贾跃亭不造车了，要All in机器人了",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T10:13:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8460-30716687.html",
+      "digest": "12月14日贾跃亭宣布FF放弃整车制造，计划整体出售整车业务及相关资产，转向机器人领域。"
+    },
+    {
+      "id": "0584f5d39af0d13d181ace45abab8013",
+      "title": "特斯拉Optimus机器人12月底冲刺周产2500台，全进自家工厂",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T10:07:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30716681.html",
+      "digest": "传特斯拉Optimus 12月底冲刺周产2500台，全部投入自家工厂内部测试，不对外销售。"
+    },
+    {
+      "id": "43ef9ad8d17c986267e9204f0be28362",
+      "title": "\"海康系\"机器人撤单，五年IPO进程终止 ！",
+      "source": "OFweek机器人",
+      "time": "2026-12-15T09:46:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8120-30716691.html",
+      "digest": "海康威视公告终止分拆海康机器人至创业板上市，五年IPO进程结束，称因市场环境变化。"
+    },
+    {
+      "id": "e8d8fadc82c46f8791b2dcdce2de26fd",
+      "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+      "source": "爱范儿",
+      "time": "2026-12-15T09:12:17.000Z",
+      "url": "https://www.ifanr.com/1701630?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "苹果推送iOS 27.3等系统，面向中国大陆用户开放首批Apple智能功能，iPhone、iPad、Mac均可使用，满血Siri AI仍待推出。"
+    },
+    {
+      "id": "bf6c7b5c75e5f5f9b5615884419c267a",
+      "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+      "source": "爱范儿",
+      "time": "2026-12-15T07:06:14.000Z",
+      "url": "https://www.ifanr.com/1701296?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "OpenAI发布Skydive功能，ChatGPT可通过语音实时操控电脑，最快模式每分钟点击超300次，并合并Chat与Work模式。"
+    },
+    {
+      "id": "c07b7ff3435f1469aae68f5c0e244a29",
+      "title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
+      "source": "爱范儿",
+      "time": "2026-12-15T07:00:37.000Z",
+      "url": "https://www.ifanr.com/1701566?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "苹果无限期推迟Apple Watch的Siri回顾和实时倒回两项AI功能，称需完善并回应用户反馈，隐私争议与州级司法审查介入。"
+    },
+    {
+      "id": "27b4179b7191c42de4818c827b35dae6",
+      "title": "小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？",
+      "source": "爱范儿",
+      "time": "2026-12-15T02:48:18.000Z",
+      "url": "https://www.ifanr.com/1701474?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "AI工具降低外卖店铺装修与品牌包装门槛，小作坊借AI模仿米其林风格连锁品牌，在多个城市扩张外卖门店。"
+    },
+    {
+      "id": "308aa65bcb814c55267fc3184b2563e3",
+      "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+      "source": "爱范儿",
+      "time": "2026-12-15T02:36:03.000Z",
+      "url": "https://www.ifanr.com/1701436?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "OpenAI发布推理水与能源消耗报告，基于ChatGPT和Codex查询抽样统计，称单次提问耗水约0.002毫升，覆盖超27%推理算力。"
+    },
+    {
+      "id": "68288e801225131343156fdff2c5a902",
+      "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+      "source": "爱范儿",
+      "time": "2026-12-15T02:35:57.000Z",
+      "url": "https://www.ifanr.com/1701040?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "苹果新任CEO特努斯在播客回应AI布局被动质疑，称苹果不想为AI而AI，并提及新一代Siri AI延期后已正式推出。"
+    },
+    {
+      "id": "afa319aafdd739f2ef0fd926d3dae464",
+      "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
+      "source": "爱范儿",
+      "time": "2026-12-15T00:04:35.000Z",
+      "url": "https://www.ifanr.com/1701326?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "DeepSeek更新V4.1 Flash，支持读屏与操作电脑且API不涨价，昇腾参与训练；OpenAI推出Skydive，苹果国行AI正式上线。"
+    },
+    {
+      "id": "f74b323152a02239a0967ed6186ae908",
+      "title": "马斯克的“天地算力”的牌局，才刚铺开",
+      "source": "智能制造网",
+      "time": "2026-12-14T17:28:48.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198725.html",
+      "digest": "特斯拉与SpaceX合并谈判告吹后，华尔街仍讨论其产业价值，TheFutureFund称若恢复谈判特斯拉股价或涨15%—20%。"
+    },
+    {
+      "id": "67d79402ac9c0089e727bf43f8acb68f",
+      "title": "84亿拟收购镭芯光电，豪威集团补链AI光互联“光电协同”",
+      "source": "智能制造网",
+      "time": "2026-12-14T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198605.html",
+      "digest": "豪威集团拟以约84.29亿元现金收购镭芯光电99.1671%股份，交易完成后镭芯光电将纳入合并报表，补链AI光互联。"
+    },
+    {
+      "id": "54f41913786c58119dd181814ddd40e1",
+      "title": "早报|Apple智能登陆中国；谷歌推出Gemini Agent智能体",
+      "source": "智能制造网",
+      "time": "2026-12-10T11:18:19.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198633.html",
+      "digest": "Apple智能在中国上线，用户可通过Siri调用千问处理照片、文档及写作任务，覆盖iPhone、iPad与Mac。"
+    },
+    {
+      "id": "00485bca07c61315f91c165a69c5d62f",
+      "title": "AI赋能车身玻璃智能装配，梅卡曼德“眼脑手”助力汽车总装柔性升级",
+      "source": "智能制造网",
+      "time": "2026-11-10T10:28:42.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198721.html",
+      "digest": "梅卡曼德以“眼脑手”方案赋能汽车总装车身玻璃装配，支持多车型共线生产下的尺寸与曲率切换。"
+    },
+    {
+      "id": "33208e74d4694e1319378fb3aea05cfb",
+      "title": "2026年度上海市先进级智能工厂拟入选名单公示",
+      "source": "智能制造网",
+      "time": "2026-11-05T13:25:21.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198716.html",
+      "digest": "上海市经信委公示2026年度上海市先进级智能工厂拟入选名单，经各区推荐、材料初评、答辩评审等程序产生。"
+    }
+  ]
+}
