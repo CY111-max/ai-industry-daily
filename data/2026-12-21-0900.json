@@ -4,8 +4,48 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-12-21T02:36:53.789Z",
+  "updatedAt": "2026-12-21T06:16:26.625Z",
   "items": [
+    {
+      "id": "f247600bd2760d723aad1f681ef7fce2",
+      "title": "深度｜国家九部委定调人形机器人：百项国标，开始给“讲故事”打分",
+      "source": "OFweek机器人",
+      "time": "2026-12-21T14:07:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8480-30717581.html",
+      "digest": "国家九部门印发人形机器人标准体系建设指南，计划2028年完成百项标准，统一接口与测试评价，推动行业从送样走向量产。"
+    },
+    {
+      "id": "964af346cd22c1c5c190f39491f4c722",
+      "title": "舞肌科技传赴港IPO：人形机器人灵巧手跨过量产门槛",
+      "source": "OFweek机器人",
+      "time": "2026-12-21T14:03:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30717579.html",
+      "digest": "舞肌科技传赴港IPO，其人形机器人灵巧手采用全直驱与自研电机，月出货破千只、半数订单来自海外，已跨过量产门槛。"
+    },
+    {
+      "id": "ff189538c7df9802b0a16e1a60f470ee",
+      "title": "国家级零碳工厂、零碳算力设施建设名单（第一批）公示",
+      "source": "智能制造网",
+      "time": "2026-12-21T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198868.html",
+      "digest": "工信部公示第一批国家级零碳工厂、零碳算力设施建设名单，经企业申报、省级推荐与专家评审产生。"
+    },
+    {
+      "id": "0fee2dbd5d9d80ddb8b727c38f7190aa",
+      "title": "工业互联网与航空制造行业融合应用参考指南(2026年)",
+      "source": "智能制造网",
+      "time": "2026-12-21T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198863.html",
+      "digest": "工信部办公厅印发《工业互联网与航空制造行业融合应用参考指南（2026年）》，指导各地推进融合应用。"
+    },
+    {
+      "id": "6c6eb171d23f477d534309977b92a8f8",
+      "title": "一只“买不到”的机器狗：赛力斯的机器人，走到哪一步了？",
+      "source": "OFweek机器人",
+      "time": "2026-12-21T11:53:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717556.html",
+      "digest": "赛力斯旗下AIROB品牌在火山引擎FORCE大会首发消费级轮足四足机器人Brio，搭载豆包大模型，支持表情与语音交互。"
+    },
     {
       "id": "d6839eb0b4cf1e655bed63f177cc0bfc",
       "title": "领航级智能工厂 | 自主可控千品共线的绿色化纤超级智能工厂",
@@ -13,6 +53,54 @@
       "time": "2026-12-21T10:29:29.000Z",
       "url": "https://www.gkzhan.com/news/detail/198855.html",
       "digest": "桐昆集团入选2026年度国家领航级智能工厂培育名单，其“自主可控千品共线的绿色化化纤超级智能工厂”聚焦化纤行业规模化生产。"
+    },
+    {
+      "id": "32040a52e8ca27c719b1d34b57b93ffe",
+      "title": "启元机器人携手中免国际，共拓个人机器人全球市场",
+      "source": "智能制造网",
+      "time": "2026-12-21T10:13:46.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198866.html",
+      "digest": "上纬新材与中免国际签署战略合作备忘录，旗下消费级具身智能品牌启元机器人将共拓个人机器人全球市场。"
+    },
+    {
+      "id": "94b509e51ab29ad912e30853312bd300",
+      "title": "一周要闻｜赛力斯发布物理AI品牌AIROB；地瓜机器人芯片出货量超1000万",
+      "source": "智能制造网",
+      "time": "2026-12-21T10:13:46.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198852.html",
+      "digest": "九部门联合印发《国家人形机器人产业标准体系建设指南》；赛力斯发布物理AI品牌AIROB，地瓜机器人芯片出货量超1000万。"
+    },
+    {
+      "id": "6c7dfb0ef8fb2cb30bd0a67ec979a9fc",
+      "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
+      "source": "IT之家",
+      "time": "2026-12-21T05:40:13.000Z",
+      "url": "https://www.ithome.com/1/044/998.htm",
+      "digest": "美团推出基于个人智能体架构的“小美”App，并同步上线“AI钱包”，打通比价、下单与履约全流程。"
+    },
+    {
+      "id": "adb840d1e3051e5272037bb127eb9cbe",
+      "title": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+      "source": "IT之家",
+      "time": "2026-12-21T05:02:55.000Z",
+      "url": "https://www.ithome.com/1/044/992.htm",
+      "digest": "开发者BadassBaboon历时三年完成《荒野大镖客：救赎》高清重制Mod《Reality Redemption》，含4K材质、动态天气与AI新增剧情对话。"
+    },
+    {
+      "id": "25c5410f3bee8ed42fa118ab9e9be4e2",
+      "title": "ENERMAX 推出 PlatiCore 850W 铂金电源：标准尺寸 ATX 全模组，599 元起",
+      "source": "IT之家",
+      "time": "2026-12-21T04:03:46.000Z",
+      "url": "https://www.ithome.com/1/044/983.htm",
+      "digest": "ENERMAX上架PlatiCore 850W铂金全模组ATX电源，符合ATX12V 3.1与PCIe CEM 5.1规范，599元起。"
+    },
+    {
+      "id": "a678efe5e1f663dfa0acf6a3067b3ff9",
+      "title": "溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期",
+      "source": "雷峰网",
+      "time": "2026-12-21T01:41:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html",
+      "digest": "溪砾科技宣布其AI+RNA小分子创新药RTX-117完成中国Ⅰ期临床并获积极结果，计划2027年上半年启动CMT适应症Ⅱ期研究。"
     },
     {
       "id": "a12c5f11e391d8d693ac49549ec837d9",
@@ -399,12 +487,36 @@
       "digest": "工信部等部门发布《工业和信息化领域非常规水利用指南(2026年版)》，推动海水淡化水等非常规水在工业领域应用。"
     },
     {
+      "id": "15f6811874534cea467d42a72802128d",
+      "title": "北京人形中试平台实现真正的“机器人造机器人”",
+      "source": "智能制造网",
+      "time": "2026-12-18T11:29:23.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198880.html",
+      "digest": "北京人形机器人创新中心CTO唐剑透露，其中试验证平台已实现真正的“机器人造机器人”。"
+    },
+    {
+      "id": "a49015ce470b34320ecb6e9ccc065182",
+      "title": "第六届船舶工业转型升级高质量发展论坛在广州成功举办",
+      "source": "智能制造网",
+      "time": "2026-12-18T11:00:49.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198872.html",
+      "digest": "中国船舶工业行业协会在广州举办第六届船舶工业转型升级高质量发展论坛，主题为从规模领先到质量领先。"
+    },
+    {
       "id": "2571e0ed8194e1518559c3b5f625c52e",
       "title": "走进产线深处，具身智能交出了第一份成绩单",
       "source": "OFweek机器人",
       "time": "2026-12-18T10:06:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717281.html",
       "digest": "2026年具身智能进入工厂，在物料搬运、机床上下料、精密装配和性能测试等工位找到应用场景。"
+    },
+    {
+      "id": "b373b3fe3ab4b8f6bd52c2166f42ff4d",
+      "title": "数十亿美元！意法半导体与亚马逊云科技签下磷化铟大单",
+      "source": "智能制造网",
+      "time": "2026-12-18T10:04:59.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198862.html",
+      "digest": "意法半导体与亚马逊云科技签第二份数十亿美元多年期协议，供应AI数据中心用磷化铟连续波激光器，并向AWS发行认股权证。"
     },
     {
       "id": "d9f44a73b72e8044b6d75f426d98b186",
@@ -455,6 +567,14 @@
       "digest": "继PIM获美国头部人形厂商量产准入后，韩企Samgi再获人形机器人上躯干框架6倍追加订单，显示供应链扩容与冗余备份趋势。"
     },
     {
+      "id": "fc836b60c3ab385257c27d1be4293308",
+      "title": "珠海：无人机＋AI识别 守护近岸蔚蓝！",
+      "source": "智能制造网",
+      "time": "2026-12-18T08:51:18.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198833.html",
+      "digest": "珠海在近岸海域部署无人机结合AI识别技术，用于台风、大潮后海岸垃圾与生态巡查，属智能制造在海洋环保场景的应用。"
+    },
+    {
       "id": "26abe7b58ebb75c560a197150dc1cf8c",
       "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
       "source": "爱范儿",
@@ -485,6 +605,14 @@
       "time": "2026-12-17T12:21:05.000Z",
       "url": "https://www.ifanr.com/1701882?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
       "digest": "文章指出GPT-6.3 Astra、MiniMax M4等模型迭代后表现起伏，用户对模型智能水平的体感反复波动。"
+    },
+    {
+      "id": "2c5ef45a1d38de75b4281026eec39911",
+      "title": "新松斩获2026高工金球奖「年度具身场景开拓标杆企业」",
+      "source": "智能制造网",
+      "time": "2026-12-17T11:48:58.000Z",
+      "url": "https://www.gkzhan.com/news/detail/198869.html",
+      "digest": "新松凭吉利义乌基地汽车焊装主线国产机器人规模化落地项目，获2026高工金球奖“年度具身场景开拓标杆企业”。"
     },
     {
       "id": "0c566c7a2f0573cdb55527f68b933850",
