@@ -4,8 +4,40 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-12-24T03:41:07.468Z",
+  "updatedAt": "2026-12-24T06:42:05.258Z",
   "items": [
+    {
+      "id": "4fb55d9e01dff9c5c4698ae1e29223c1",
+      "title": "上岗！宇树G1-D进工厂造车",
+      "source": "OFweek机器人",
+      "time": "2026-12-24T14:39:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30718270.html",
+      "digest": "宇树科技披露双臂人形机器人G1-D在汽配工厂落地，为汽车座舱内饰件供应商承担多工位上下料作业。"
+    },
+    {
+      "id": "6e36ab1370edd7ea3af1c8a8d7ff3542",
+      "title": "同一家机器人公司，为什么同时值85亿和130亿？",
+      "source": "OFweek机器人",
+      "time": "2026-12-24T14:19:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30718258.html",
+      "digest": "柯力传感公告投资普渡科技，同时提示其机器人力学传感器业务收入占比不足1%，双方尚未开展业务合作。"
+    },
+    {
+      "id": "757a594e691c9dbdbc270a7767238d99",
+      "title": "贾跃亭不造车了！转身开起机器人新工厂：目标年产1万台",
+      "source": "OFweek机器人",
+      "time": "2026-12-24T13:35:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30718243.html",
+      "digest": "法拉第未来宣布其加州圣贝纳迪诺机器人新工厂投入运营并启动试生产，目标分阶段扩建至年产1万台。"
+    },
+    {
+      "id": "08f617b086e6bd20b456e8e7be0c1bab",
+      "title": "从立体感知到安全防护，解码Safety Airy三维安全解决方案",
+      "source": "智能制造网",
+      "time": "2026-12-24T13:27:32.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199058.html",
+      "digest": "Safety Airy推出三维安全解决方案，针对智能仓库中无人叉车与作业人员混行场景进行风险感知与防护。"
+    },
     {
       "id": "6441d145cabe4357489049f1b5f0f08a",
       "title": "政策利好落地！机器人等迎来民企参与国家重大项目新窗口",
@@ -95,12 +127,140 @@
       "digest": "挪威人形机器人Proppy在家清洁测试中失控，联合创始人抱住才制止，凸显家庭场景物理安全边界仍是进家门槛。"
     },
     {
+      "id": "07d5f40b5cb14c49ce4e284a8c6766bd",
+      "title": "超 135 万条客户记录泄露：卡西欧报告网络安全事件",
+      "source": "IT之家",
+      "time": "2026-12-24T06:32:29.000Z",
+      "url": "https://www.ithome.com/1/046/821.htm",
+      "digest": "卡西欧因第三方电商营销服务商Yotpo系统遭入侵，约135万条客户记录存在泄露风险，宜家、Kmart等多家企业亦受波及。"
+    },
+    {
+      "id": "c4df0f3f4dedec09aaca57d7575d3bf0",
+      "title": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
+      "source": "IT之家",
+      "time": "2026-12-24T05:58:42.000Z",
+      "url": "https://www.ithome.com/1/046/812.htm",
+      "digest": "微软计划2027年1月将Win11 AI+ PC本地模型由Phi Silica升级为Aion 1.0 Instruct，参数量缩小39.47%，上下文长度增至3"
+    },
+    {
+      "id": "8603390ed97f7953818974a270540704",
+      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+      "source": "爱范儿",
+      "time": "2026-12-24T05:37:32.000Z",
+      "url": "https://www.ifanr.com/1704211?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "OpenAI、Anthropic、Kimi、Meta等年末密集发布GPT-Ada、Claude Opus 5.6等新模型，字节推出世界模型Seed-World "
+    },
+    {
+      "id": "7aa1edf867acc36334cf6534611c4211",
+      "title": "影驰发布 AI 智能体主机：基于同德产品，两款搭载锐龙 AI Max+ 395",
+      "source": "IT之家",
+      "time": "2026-12-24T05:34:45.000Z",
+      "url": "https://www.ithome.com/1/046/807.htm",
+      "digest": "影驰发布3款AI智能体主机，产品源自母公司同德，其中两款搭载锐龙AI Max+ 395处理器。"
+    },
+    {
+      "id": "876eb24c4a576a36ff62bd2681ed6956",
+      "title": "“追觅系”机器人公司魔法原子否认“被变卖”传闻：相关报道信息不实，按既定规划推进融资工作",
+      "source": "IT之家",
+      "time": "2026-12-24T05:30:47.000Z",
+      "url": "https://www.ithome.com/1/046/806.htm",
+      "digest": "追觅孵化的魔法原子否认被变卖传闻，称业务运营正常并按既定规划推进融资，CTO陈春玉已卸任转任技术顾问。"
+    },
+    {
+      "id": "6646ad7954ff00e21a2f31669c6be5bf",
+      "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
+      "source": "IT之家",
+      "time": "2026-12-24T05:16:47.000Z",
+      "url": "https://www.ithome.com/1/046/803.htm",
+      "digest": "鸿海与川崎重工合资设立AI机器人公司，鸿海系持股51%、川崎49%，初期聚焦标准半人形机器人，推动商业化应用。"
+    },
+    {
+      "id": "7b90abee85f4cba31c58b2f63918a23c",
+      "title": "腾讯混元发布 Hy4.1 flash 模型：相比 Hy4 flash 提速 25%，价格不变",
+      "source": "IT之家",
+      "time": "2026-12-24T04:49:39.000Z",
+      "url": "https://www.ithome.com/1/046/799.htm",
+      "digest": "腾讯混元发布并开源Hy4.1 flash模型，改进日常办公、前端编程与电脑操作能力，较Hy4 flash提速25%且Token消耗减少30%以上。"
+    },
+    {
+      "id": "b11cd7d67d95da5d29a760b4ab45f91d",
+      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "source": "量子位",
+      "time": "2026-12-24T04:46:27.000Z",
+      "url": "https://www.qbitai.com/2026/12/519165.html",
+      "digest": "金山办公WPS灵犀独立客户端升级至2.0，打通WPS原生办公组件CLI供Agent调用，并新增个人记忆空间与实时人机协同能力。"
+    },
+    {
+      "id": "612410564e1fa4d82d5f1b3a3484c63a",
+      "title": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
+      "source": "IT之家",
+      "time": "2026-12-24T04:41:16.000Z",
+      "url": "https://www.ithome.com/1/046/798.htm",
+      "digest": "英国警务AI机构PoliceAI披露，美国警方试验AI转录软件时，警员核查错误耗时超过软件节省的时间。"
+    },
+    {
+      "id": "8fffdff4f73f573210b956690153f8c6",
+      "title": "网络安全警告引发加拿大民众恐慌，银行 ATM 小额现钞一度被取空",
+      "source": "IT之家",
+      "time": "2026-12-24T04:35:26.000Z",
+      "url": "https://www.ithome.com/1/046/796.htm",
+      "digest": "加拿大联邦政府发布网络攻击警告后，央行称现金需求上升，正与银行调配现金并称储备充足。"
+    },
+    {
+      "id": "0a1705f5cd1db80b4b6e0088f0cfa519",
+      "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
+      "source": "IT之家",
+      "time": "2026-12-24T04:14:28.000Z",
+      "url": "https://www.ithome.com/1/046/795.htm",
+      "digest": "越南宁平省公安厅12月23日投用人形AI机器人助手，协助民众办理行政业务。"
+    },
+    {
+      "id": "fbb8bda7a6ecfcb7318de538b009d914",
+      "title": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”",
+      "source": "IT之家",
+      "time": "2026-12-24T04:06:35.000Z",
+      "url": "https://www.ithome.com/1/046/788.htm",
+      "digest": "领英、Honeycomb.io和DoorDash在QCon AI大会分享生产环境智能体管控经验，领英禁止机器人修改Kubernetes状态。"
+    },
+    {
+      "id": "e20a34429c0dd78291c369cb48dcb57c",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "source": "量子位",
+      "time": "2026-12-24T04:05:53.000Z",
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "digest": "上汽大众表示将借助AI减少工程师整理测试数据、编制测试报告等重复性案头工作，使其聚焦实车验证与复杂问题分析。"
+    },
+    {
+      "id": "a3d3d04c818f90e5f851ff81b79da215",
+      "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+      "source": "爱范儿",
+      "time": "2026-12-24T04:00:46.000Z",
+      "url": "https://www.ifanr.com/1704177?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "物原科技发布通用物理基础模型TensorAxiom，覆盖12领域30项仿真任务，单样本预测数秒完成，速度约为传统求解器1000倍。"
+    },
+    {
+      "id": "e52ec04d0fa3188a8d79a2c313122596",
+      "title": "Roblox 同意支付 7500 万美元和解金，承诺进行全面儿童安全改革",
+      "source": "IT之家",
+      "time": "2026-12-24T03:33:17.000Z",
+      "url": "https://www.ithome.com/1/046/770.htm",
+      "digest": "Roblox与得州总检察长达成和解，支付7500万美元并承诺全面儿童安全改革。"
+    },
+    {
       "id": "b30e578b4e01767197ed1b1da2e7fd63",
       "title": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
       "source": "IT之家",
       "time": "2026-12-24T03:15:12.000Z",
       "url": "https://www.ithome.com/1/046/735.htm",
       "digest": "Figure AI公布名为The Loop的人形机器人研究中心，可容纳约400台机器人练习家务，探索机器人从实操中学习并共享经验。"
+    },
+    {
+      "id": "c7ed8cfbb7f70e9c75ba723a8c43b49c",
+      "title": "苏昊亮相 GAIR 2026：在具身智能的征途上，以长期主义上下求索",
+      "source": "雷峰网",
+      "time": "2026-12-24T03:11:00.000Z",
+      "url": "https://www.leiphone.com/category/robot/5N373uzack6mXuLN.html",
+      "digest": "复旦大学通用物理智能研究院创始院长苏昊在GAIR 2026演讲，分享其二十年具身智能研究路径及对物理智能的判断。"
     },
     {
       "id": "0533499489512028c0560d5d2514326b",
@@ -149,6 +309,14 @@
       "time": "2026-12-24T02:27:24.000Z",
       "url": "https://www.ithome.com/1/046/671.htm",
       "digest": "Anthropic限制外部用户用Claude做预训练研究，引发DeClaude退订活动，杨立昆、马斯克等公开支持，退订额已超30万美元。"
+    },
+    {
+      "id": "736290d7601e5c89849f1ac1a672467b",
+      "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
+      "source": "雷峰网",
+      "time": "2026-12-24T02:12:00.000Z",
+      "url": "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html",
+      "digest": "元点机器人发布迪士尼官方独家授权的WALL·E瓦力陪伴机器人，1:1复刻电影原型并搭载原版语音包，可手势交互与成长。"
     },
     {
       "id": "da0abe19d23513d689452bb5289f0fe6",
@@ -285,6 +453,14 @@
       "time": "2026-12-23T17:35:51.000Z",
       "url": "https://www.gkzhan.com/news/detail/198915.html",
       "digest": "北京人形机器人创新中心CTO唐剑预判2027年具身智能将迎“ChatGPT时刻”，行业洗牌同步临近。"
+    },
+    {
+      "id": "d84162b56ab1009e9cb518c7cb49cf44",
+      "title": "让机器人读懂三维图纸，焜傲钢结构智能焊接解决方案",
+      "source": "智能制造网",
+      "time": "2026-12-23T17:35:51.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199056.html",
+      "digest": "焜傲机器人推出钢结构智能焊接方案，让机器人直接读懂三维图纸，减少频繁换型时的示教编程准备时间。"
     },
     {
       "id": "d7141b098c8e683829254da407b1375d",
@@ -757,6 +933,14 @@
       "time": "2026-12-17T11:49:39.000Z",
       "url": "https://www.gkzhan.com/news/detail/198916.html",
       "digest": "DeepSeek将在网页和App端推出按量计费付费功能，默认免费，用户用完免费额度后可自行开启付费。"
+    },
+    {
+      "id": "a608df325b810480bb591c224ef66142",
+      "title": "四方签约共建“AI＋新药创制”全链条转化生态",
+      "source": "智能制造网",
+      "time": "2026-12-15T10:47:01.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199062.html",
+      "digest": "四方签约共建“AI＋新药创制”全链条转化生态，此前重庆经信委曾与齐鲁制药就创新资源对接等座谈。"
     },
     {
       "id": "42eea43dc57604b78dc4301edf243b9f",
