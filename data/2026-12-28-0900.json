@@ -1,0 +1,354 @@
+{
+  "id": "2026-12-28-0900",
+  "date": "2026-12-28",
+  "slot": "0900",
+  "slotLabel": "09:00",
+  "generation": "morning",
+  "updatedAt": "2026-12-28T02:23:12.731Z",
+  "items": [
+    {
+      "id": "b76432b6383cd6a8aa730efb9fde4a8e",
+      "title": "模型迭代如何接上工业交付？从慧闻机器人与无界动力合作看具身智能的产业鸿沟",
+      "source": "OFweek机器人",
+      "time": "2026-12-28T09:26:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30718585.html",
+      "digest": "慧闻机器人与无界动力合作，反映具身智能模型持续迭代与工业系统稳定运行、明确验收之间的产业鸿沟。"
+    },
+    {
+      "id": "2ff89deb82521c3df2ba22f62b3e8f42",
+      "title": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日",
+      "source": "IT之家",
+      "time": "2026-12-28T02:08:28.000Z",
+      "url": "https://www.ithome.com/1/048/318.htm",
+      "digest": "魅族科技宣布与DreamGoGo联合举办春季AI新品发布会，定档1月6日14:30全网直播。"
+    },
+    {
+      "id": "229de42fbfc9466d33ce413f1b35b30d",
+      "title": "全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问",
+      "source": "IT之家",
+      "time": "2026-12-28T02:02:34.000Z",
+      "url": "https://www.ithome.com/1/048/317.htm",
+      "digest": "华邦电子发现部分信息系统遭未经授权访问，已启动隔离与防护措施；该事件暂未对运营和财务造成重大影响，数据泄露情况仍在调查。"
+    },
+    {
+      "id": "1a1ed2d5806f5666681d98ddd2aae6e2",
+      "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+      "source": "爱范儿",
+      "time": "2026-12-28T02:00:38.000Z",
+      "url": "https://www.ifanr.com/1704707?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "筷子科技发布商业视频生成评测标准ViCoBench，对七款商用AI视频模型进行真实场景评测并自动路由派单。"
+    },
+    {
+      "id": "885877d6be9ee035abfb43d2c0a7ea85",
+      "title": "消息称三星电机拟斥资 8000 亿韩元在釜山建设新 MLCC 产线，目标 2028 年量产",
+      "source": "IT之家",
+      "time": "2026-12-28T01:45:28.000Z",
+      "url": "https://www.ithome.com/1/048/305.htm",
+      "digest": "三星电机拟投资8000亿韩元在釜山闲置厂房新建MLCC产线，2027年一季度动工、2028年量产，以应对AI与自动驾驶领域的高容量MLCC需求。"
+    },
+    {
+      "id": "e0a15a24176f5aab0878d5df71d930bf",
+      "title": "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶",
+      "source": "IT之家",
+      "time": "2026-12-28T01:05:51.000Z",
+      "url": "https://www.ithome.com/1/048/296.htm",
+      "digest": "日本三省堂公布2026年度词汇为「ギュられる」，该词形容因AI被取代、淘汰甚至失去工作，反映AI对就业的影响。"
+    },
+    {
+      "id": "e4cd91f806cc44ea42b89c70a3be5a54",
+      "title": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案",
+      "source": "IT之家",
+      "time": "2026-12-28T00:52:49.000Z",
+      "url": "https://www.ithome.com/1/048/293.htm",
+      "digest": "小鹏旗下极睿智芯与斯年智驾、均联智行签署三方战略合作，将基于小鹏图灵AI芯片联合开发高算力域控制器及L4级重载物理AI解决方案。"
+    },
+    {
+      "id": "6a746f2e818a75c6aa7a3d977d291e1a",
+      "title": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
+      "source": "IT之家",
+      "time": "2026-12-28T00:47:48.000Z",
+      "url": "https://www.ithome.com/1/048/292.htm",
+      "digest": "贾跃亭预告FF Robotics将于CES 2027举办机器人生态发布会，首秀BIU版机器狗新品，并称FF Robotics机器人新工厂已启动试生产。"
+    },
+    {
+      "id": "16177df100f0a861ceb4a16d421ef1b4",
+      "title": "消息称三星电子将废除软件能力认证考试，员工评价转向 AI 应用能力",
+      "source": "IT之家",
+      "time": "2026-12-28T00:37:41.000Z",
+      "url": "https://www.ithome.com/1/048/288.htm",
+      "digest": "三星电子将于本月底废除2013年引入的内部软件能力认证考试，员工能力认定标准从编程能力转向AI应用能力。"
+    },
+    {
+      "id": "9bd4a010bd7fa8d239a37ae912318a36",
+      "title": "韩国测试在学校附近十字路口部署 AI“右转提醒器”：可实时监测斑马线行人，提醒驾驶员减速停车",
+      "source": "IT之家",
+      "time": "2026-12-28T00:32:00.000Z",
+      "url": "https://www.ithome.com/1/048/287.htm",
+      "digest": "韩国南杨州市在两所小学附近十字路口部署AI“右转提醒器”，通过AI摄像头实时监测斑马线行人并动态提示驾驶员减速停车。"
+    },
+    {
+      "id": "725e5f4be505801e19353917bb21c759",
+      "title": "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
+      "source": "IT之家",
+      "time": "2026-12-28T00:23:23.000Z",
+      "url": "https://www.ithome.com/1/048/285.htm",
+      "digest": "北京移动千卡级“京芯”智算中心一期于2026年11月点亮，以摩尔线程MTT S5000 GPU为算力底座，部署1500P AI算力，首月实现满载。"
+    },
+    {
+      "id": "5f62b417e0b7ee8caad1f9a8e09d6f0a",
+      "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+      "source": "爱范儿",
+      "time": "2026-12-28T00:00:56.000Z",
+      "url": "https://www.ifanr.com/1704750?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "早报：SK海力士提前量产HBM4E，国内首条8英寸硅光量产线在苏州通线，高盛预计存储芯片2028年转跌。"
+    },
+    {
+      "id": "e7567ca478538cdffa034b571ac91191",
+      "title": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
+      "source": "IT之家",
+      "time": "2026-12-27T23:52:57.000Z",
+      "url": "https://www.ithome.com/1/048/279.htm",
+      "digest": "消息人士曝光苹果iPhone Air 2镜头保护玻璃，显示该机由单摄升级为双摄，延续横向镜头模组设计，长焦仍缺席。"
+    },
+    {
+      "id": "9372f50b053c41e0641b6f90ca3ed3f7",
+      "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
+      "source": "IT之家",
+      "time": "2026-12-27T23:25:07.000Z",
+      "url": "https://www.ithome.com/1/048/274.htm",
+      "digest": "微软CEO纳德拉发文将当前AI热潮与文艺复兴类比，并表示不确定AI技术能否真正让人们过上更好的生活。"
+    },
+    {
+      "id": "46cc304aeb474478093285db6e7951e0",
+      "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+      "source": "IT之家",
+      "time": "2026-12-27T23:04:19.000Z",
+      "url": "https://www.ithome.com/1/048/271.htm",
+      "digest": "法国Mistral AI通知客户其云设施遭网络攻击，第三方未经授权访问Vibe助手多个沙盒环境，可能涉及源代码、机密文件及敏感凭据。"
+    },
+    {
+      "id": "0e4d778d94b811a004f9f0bebe3d73a8",
+      "title": "谷歌将于 2027 年 1 月停用 Gmail 网页版“检查其他账户的邮件”及“Gmailify”2 项功能",
+      "source": "IT之家",
+      "time": "2026-12-27T22:49:30.000Z",
+      "url": "https://www.ithome.com/1/048/269.htm",
+      "digest": "谷歌宣布将于2027年1月停用Gmail网页版“检查其他账户的邮件”和Gmailify两项第三方邮箱功能，已导入邮件不受影响。"
+    },
+    {
+      "id": "b4a1671b8517671e43afaa22034ed653",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "source": "量子位",
+      "time": "2026-12-27T04:32:38.000Z",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "digest": "OpenAI翁家翌提出237行纯代码策略，在11项MuJoCo连续控制任务中以7胜1平3负击败SAC/TQC神经网络策略。"
+    },
+    {
+      "id": "462692426f5eba15833a00cad0687b8d",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "source": "量子位",
+      "time": "2026-12-27T02:15:14.000Z",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "digest": "量子位报道OpenAI在数学猜想证明方面取得进展，原文仅附参考链接，未披露具体方法与结论。"
+    },
+    {
+      "id": "2b6bed05c70b009e16cb60c5adc3fec8",
+      "title": "进厂“上班”的机器人，交出了第一份考勤表",
+      "source": "智能制造网",
+      "time": "2026-12-26T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199139.html",
+      "digest": "IFR统计显示，2025年全球全尺寸人形机器人销量约7000台，2026年被业内视为量产元年，主要面向商用场景。"
+    },
+    {
+      "id": "3dddd61b55445877c57b4698d7aa326c",
+      "title": "总投资超5000万！粤西将建“优必选系”人形机器人生产基地",
+      "source": "智能制造网",
+      "time": "2026-12-26T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199149.html",
+      "digest": "广东茂优智造机器人公司高州具身智能机器人总装制造中心项目备案通过，总投资5260.78万元，落地茂名蒲康工业园。"
+    },
+    {
+      "id": "ebc25493891618f9adccb039728d64a9",
+      "title": "联泰科技3D打印智能工厂 入选2026年度上海市先进级智能工厂名单",
+      "source": "智能制造网",
+      "time": "2026-12-26T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199153.html",
+      "digest": "上海联泰科技“3D打印智能工厂”入选2026年度上海市先进级智能工厂名单，该公司为工业级3D打印综合解决方案提供商。"
+    },
+    {
+      "id": "fac07d1010e98392a1e5bcfca9f9bf03",
+      "title": "慧闻机器人与无界动力签署战略合作协议",
+      "source": "智能制造网",
+      "time": "2026-12-26T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199152.html",
+      "digest": "慧闻机器人与无界动力签署战略合作协议，聚焦具身智能模型迭代与工业系统稳定交付之间的节奏协调。"
+    },
+    {
+      "id": "c0b159c924d491c797c901696c716b7b",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "source": "量子位",
+      "time": "2026-12-26T11:41:30.000Z",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "digest": "蚂蚁百灵发布Ling-3.3-flash，参数规模不变，跨应用任务完成度由54.5%升至78.7%，幻觉率降约40%。"
+    },
+    {
+      "id": "f33c0d1029c4700835209bacee2ed706",
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "source": "量子位",
+      "time": "2026-12-26T06:43:31.000Z",
+      "url": "https://www.qbitai.com/2026/12/519708.html",
+      "digest": "OpenAI招聘年薪270万元的校长岗位，筹建面向企业的AI转型学院，原文仅附参考链接。"
+    },
+    {
+      "id": "0d2a341856a642368ab9953a4869451f",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” &#124; 对话北坡",
+      "source": "量子位",
+      "time": "2026-12-26T06:25:13.000Z",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "digest": "北坡CEO颜航预测2027年AI与芯片将像Vibe Coding一样爆发，其曾任InternLM预训练负责人。"
+    },
+    {
+      "id": "7bd10b33baf0086667b7012c29a01a6e",
+      "title": "流形空间：一年融了近10亿，世界模型公司何去何从？",
+      "source": "OFweek机器人",
+      "time": "2026-12-25T16:28:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30718505.html",
+      "digest": "世界模型公司流形空间一年融资近10亿元，面对英伟达、谷歌、腾讯等具备算力与分发渠道的对手。"
+    },
+    {
+      "id": "767e8d2fc6d1ce4ef3d40945ca8f4dbe",
+      "title": "安庆市召开食品安全“互联网+AI监管”工作推进会",
+      "source": "智能制造网",
+      "time": "2026-12-25T14:25:43.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199134.html",
+      "digest": "安庆市市场监管局召开食品安全“互联网+AI监管”推进会，落实省局智慧监管部署，推动监管提质增效。"
+    },
+    {
+      "id": "be114660890da9dd01e0e9aec5c52bbd",
+      "title": "宿州市食品安全“互联网+AI监管”工作推进会议召开",
+      "source": "智能制造网",
+      "time": "2026-12-25T14:21:44.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199135.html",
+      "digest": "宿州市市场监管局召开食品安全“互联网+AI监管”推进会，针对设备接入率不高、在线率偏低等问题部署平台落地。"
+    },
+    {
+      "id": "947c1f200db48cd879f1ae7956385dec",
+      "title": "派斯林加码仓储自动化，拓展多赛道智能制造",
+      "source": "智能制造网",
+      "time": "2026-12-25T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199106.html",
+      "digest": "派斯林全资子公司与客户签订约5.09亿元仓储自动化输送与搬运系统订单，交付期为2027年至2029年1月。"
+    },
+    {
+      "id": "c95ad3c95db12ebeaaa20295f78b691d",
+      "title": "总投资超5000万！粤西将建“优必选系”人形机器人生产基地",
+      "source": "OFweek机器人",
+      "time": "2026-12-25T11:55:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30718444.html",
+      "digest": "广东茂优智造机器人公司高州具身智能机器人总装制造中心项目备案通过，总投资5260.78万元，落地蒲康工业园。"
+    },
+    {
+      "id": "0035c07d799bce4120f178c4be7353e9",
+      "title": "从模型到基础设施：人工智能效率优化的新方向",
+      "source": "智能制造网",
+      "time": "2026-12-25T11:46:59.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199120.html",
+      "digest": "文章指出AI从技术实验走向大规模商业部署，行业关注点转向成本、响应速度等效率优化与基础设施层面。"
+    },
+    {
+      "id": "af4995cdd3083bca225a978989f71a08",
+      "title": "早报|我国生成式AI用户达7.11亿；广州发布人工智能促进条例",
+      "source": "智能制造网",
+      "time": "2026-12-25T11:46:59.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199041.html",
+      "digest": "我国生成式AI用户达7.11亿，广州发布人工智能促进条例；摩根士丹利预测2050年全球机器人硬件销售额达25万亿美元。"
+    },
+    {
+      "id": "9477ff7c6d760aebbfced18d6b6cc5b7",
+      "title": "明年的机器人行业，倒闭潮应该是情理之中。",
+      "source": "OFweek机器人",
+      "time": "2026-12-25T11:36:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30718421.html",
+      "digest": "12月24日A股30多只人形机器人概念股涨停，斯菱智驱、恒工精密等20CM涨停，板块资金热度高涨。"
+    },
+    {
+      "id": "b9196cfe156083281d74c819ee9dafe2",
+      "title": "追觅俞浩的机器人业务谁来接盘？魔法原子到底值不值35亿？",
+      "source": "OFweek机器人",
+      "time": "2026-12-25T09:56:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30718368.html",
+      "digest": "京东决定注资追觅，缓解其资金压力；追觅旗下机器人业务魔法原子估值35亿元，归属待定。"
+    },
+    {
+      "id": "edbc10d4d65dae3c8d4811874319daf8",
+      "title": "软银联手大和房屋：人形机器人进工地，先干地板施工",
+      "source": "OFweek机器人",
+      "time": "2026-12-25T09:55:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30718367.html",
+      "digest": "软银与大和房屋合作推进建筑Physical AI，人形机器人进场测试室内地板施工，负责立柱涂胶与安装。"
+    },
+    {
+      "id": "8bce1c824cb3e1c1ff7e53004bed9672",
+      "title": "宇树机器人进厂市值近3000亿：工业落地序幕才刚开始",
+      "source": "OFweek机器人",
+      "time": "2026-12-25T09:53:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30718365.html",
+      "digest": "宇树G1-D双臂人形机器人进入汽配厂做多工件上下料，市值一度近3000亿，官方称工业落地序幕刚启。"
+    },
+    {
+      "id": "4160909d93e5a36e53db7d9b8700f482",
+      "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+      "source": "爱范儿",
+      "time": "2026-12-25T08:54:45.000Z",
+      "url": "https://www.ifanr.com/1704388?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "独立开发者Rozz Games五年制作的赛车游戏被网友用约4.62美元Token经ChatGPT复刻并开源上传GitHub。"
+    },
+    {
+      "id": "556cbce1a338eb574996a64e73445c78",
+      "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+      "source": "爱范儿",
+      "time": "2026-12-25T06:03:30.000Z",
+      "url": "https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "IDC数据显示2025年全球扫地机器人出货2412万台，前五厂商全为中国品牌，追觅等企业出海面临AI推荐新挑战。"
+    },
+    {
+      "id": "d30c4b8d257d35805d53b876296639cd",
+      "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+      "source": "爱范儿",
+      "time": "2026-12-25T00:38:11.000Z",
+      "url": "https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "早报：曝京东方获批量产iPad Air OLED，SpaceX拟2027年采购约2500亿美元英伟达芯片，腾讯开源Hy4.1 flash。"
+    },
+    {
+      "id": "664c631e308959bc9da423315d8880c4",
+      "title": "川崎重工联手鸿海系，拟在台湾合资做AI机器人",
+      "source": "OFweek机器人",
+      "time": "2026-12-24T15:41:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8460-30718285.html",
+      "digest": "川崎重工与鸿海科技集团及广宇科技签署MOU，拟在台湾设立AI机器人合资公司，结合双方技术与全球业务。"
+    },
+    {
+      "id": "5a02bfadfc859ef2c7c4ccdf48a8b369",
+      "title": "机器人不必长得像人，优艾智合要去香港IPO",
+      "source": "OFweek机器人",
+      "time": "2026-12-24T14:47:00.000Z",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30718274.html",
+      "digest": "移动机器人公司优艾智合拟赴香港IPO，聚焦既有设备未解决或改造成本过高的工厂环节，曾获晶圆厂测试邀请。"
+    },
+    {
+      "id": "01a7ad77420a631dec719a9a9737073d",
+      "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+      "source": "爱范儿",
+      "time": "2026-12-24T11:00:22.000Z",
+      "url": "https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "腾讯AI智能体产品QClaw正式停止运营，用户可迁移至WorkBuddy或下载记忆与聊天记录备份。"
+    },
+    {
+      "id": "cab1d0b72b91cb575e4e7e940b7fbb27",
+      "title": "快讯|2027年将加快智能产品推广应用；2030年中国AI云市场将迈向万亿规模",
+      "source": "智能制造网",
+      "time": "2026-10-27T17:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199119.html",
+      "digest": "三星SmartThings接入ChatGPT支持自然语言控制；另有预测称2030年中国AI云市场将迈向万亿规模。"
+    }
+  ]
+}
