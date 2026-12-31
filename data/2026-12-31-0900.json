@@ -4,7 +4,7 @@
   "slot": "0900",
   "slotLabel": "09:00",
   "generation": "morning",
-  "updatedAt": "2026-12-31T03:52:52.245Z",
+  "updatedAt": "2026-12-31T07:17:54.660Z",
   "items": [
     {
       "id": "75dee08f64d58af4f69f883eaf5e98c7",
@@ -23,6 +23,22 @@
       "digest": "中国信通院南方分院联合上海海洋大学对全自主巡航AI探鱼无人艇开展海上通信系统电磁兼容性现场测试，并出具测试报告与证书。"
     },
     {
+      "id": "6adbee753188bf08fa08038d0e86dad5",
+      "title": "2027年实施大规模设备更新和消费品以旧换新政策",
+      "source": "智能制造网",
+      "time": "2026-12-31T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199388.html",
+      "digest": "国家发改委、财政部发布通知，部署2027年实施大规模设备更新和消费品以旧换新政策。"
+    },
+    {
+      "id": "3314e7c8ac51cff5017e8d2a6d61c386",
+      "title": "国家基础地理信息中心网络安全设备采购项目中标公告",
+      "source": "智能制造网",
+      "time": "2026-12-31T12:00:00.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199373.html",
+      "digest": "国家基础地理信息中心网络安全设备采购项目公开招标结果公布，预算385万元。"
+    },
+    {
       "id": "3679ef1c4d0ab64d840b0a4d97b3c4ba",
       "title": "原力灵机与临界点达成战略合作，共同探索具身灵巧操作",
       "source": "智能制造网",
@@ -37,6 +53,14 @@
       "time": "2026-12-31T10:43:26.000Z",
       "url": "https://www.gkzhan.com/news/detail/199366.html",
       "digest": "制鞋机器人厂商中科慧灵完成数千万元A3轮融资，由鼎晖百孚独家投资，此前10月刚完成数亿元A++轮融资。"
+    },
+    {
+      "id": "ed3aa96678e56e0eb9512ef0f8ac4110",
+      "title": "上海市“新一代智能制造”供需对接系列会具身智能专场活动顺利举办",
+      "source": "智能制造网",
+      "time": "2026-12-31T09:57:30.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199355.html",
+      "digest": "上海市举办“新一代智能制造”供需对接系列会具身智能专场，推动制造业智能化转型与服务商体系培育。"
     },
     {
       "id": "aa36172a3d3e8b1f4f8a57c95e5e789c",
@@ -69,6 +93,94 @@
       "time": "2026-12-31T09:22:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30719266.html",
       "digest": "长城润滑油与北京人形签署战略合作协议，围绕机器人关节传动频繁启停、冲击载荷等场景共研润滑方案。"
+    },
+    {
+      "id": "6467339cc8938723a9c8cf7fcfba293b",
+      "title": "Meta 被指借 AI 开展裁员，25 名前员工申请暂时复职却遭法院驳回",
+      "source": "IT之家",
+      "time": "2026-12-31T07:03:14.000Z",
+      "url": "https://www.ithome.com/1/050/363.htm",
+      "digest": "美国联邦法官驳回25名Meta前员工暂时复职申请，该案指控Meta裁员时过度依赖AI工具，歧视残障及休病假员工。"
+    },
+    {
+      "id": "1e8d723f8c760f7d0aff40bcd9be56c3",
+      "title": "算力碾压同行：SpaceX 成全球最大 AI 超算巨头，马斯克晒 120 万块英伟达 Blackwell 芯片家底",
+      "source": "IT之家",
+      "time": "2026-12-31T06:49:03.000Z",
+      "url": "https://www.ithome.com/1/050/315.htm",
+      "digest": "马斯克称SpaceX已有超120万块Blackwell GPU运行，其中100万块为GB300，较9月翻倍，成全球最大AI超算集群之一。"
+    },
+    {
+      "id": "2761bbdcdc9e7901df68d00f3086c784",
+      "title": "美议员提案要求下载开源 AI 模型前“实名登记”，以防止黑客滥用",
+      "source": "IT之家",
+      "time": "2026-12-31T06:48:06.000Z",
+      "url": "https://www.ithome.com/1/050/312.htm",
+      "digest": "美国两党众议员提出《TRACE法案》，要求AI模型平台收集并保存用户上传下载开放权重模型时的身份信息。"
+    },
+    {
+      "id": "f5fe983b667d4895c410443a9ffc3339",
+      "title": "印度一服务员佩戴 5 台摄像头上班：被指用于训练机器人，引发“AI 取代人类”疑虑",
+      "source": "IT之家",
+      "time": "2026-12-31T06:33:52.000Z",
+      "url": "https://www.ithome.com/1/050/288.htm",
+      "digest": "印度班加罗尔一餐厅服务员佩戴5台摄像头点餐，被指为机器人训练采集数据，引发AI取代人类就业的争议。"
+    },
+    {
+      "id": "a16bf587fe2d9d7cdeaac87c25af5702",
+      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "source": "爱范儿",
+      "time": "2026-12-31T06:27:24.000Z",
+      "url": "https://www.ifanr.com/1705670?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "digest": "Sand.ai发布MAGI-2.5视频生成模型，支持4-30秒1080p有声视频，参考素材增至70个，API定价维持不变。"
+    },
+    {
+      "id": "627a282d1cfd53d8b8146e4d0224739c",
+      "title": "奇瑞尹同跃 2027 年新年献词：要把具身智能产业发展为与汽车并重的主业",
+      "source": "IT之家",
+      "time": "2026-12-31T06:21:23.000Z",
+      "url": "https://www.ithome.com/1/050/243.htm",
+      "digest": "奇瑞尹同跃在新年献词中提出，2027年将具身智能发展为与汽车并重的主业，聚焦Robotaxi与Robot两大方向。"
+    },
+    {
+      "id": "6a4aed5728ae076e799ba0844bf16c1e",
+      "title": "花旗 2027 网安七大预测：企业被迫交“AI 税”，小众软件迎商业化爆发",
+      "source": "IT之家",
+      "time": "2026-12-31T06:18:13.000Z",
+      "url": "https://www.ithome.com/1/050/241.htm",
+      "digest": "花旗研报预测2027年网络安全成企业「AI税」，安全预算阶梯式增长，漏洞修复与AI智能体治理成重点。"
+    },
+    {
+      "id": "232bef6ad2df3bff682e3d221807080a",
+      "title": "腾讯总办新年全员信：所有核心业务站上 AI 革命最前线，开启新一轮创业",
+      "source": "IT之家",
+      "time": "2026-12-31T05:29:58.000Z",
+      "url": "https://www.ithome.com/1/050/232.htm",
+      "digest": "腾讯总办发全员信，提出所有核心业务站上AI革命最前线、开启新一轮创业，并称Hy模型Token调用量达每天100T以上。"
+    },
+    {
+      "id": "5cd87b09e00003955663c660d32e48e1",
+      "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+      "source": "IT之家",
+      "time": "2026-12-31T04:25:13.000Z",
+      "url": "https://www.ithome.com/1/050/221.htm",
+      "digest": "中国电信星辰AGI实验室开源2850亿参数MoE模型Xing4.1-Flash，用8192张昇腾910C与MindSpore训练，主打智能体与编程。"
+    },
+    {
+      "id": "b642ebe1253557e37c43b512542561cf",
+      "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
+      "source": "IT之家",
+      "time": "2026-12-31T03:57:32.000Z",
+      "url": "https://www.ithome.com/1/050/217.htm",
+      "digest": "元戎启行合并超流体实验室与纯视觉预训练主线，由前DeepSeek多模态核心研究员、首席科学家阮翀负责，整合数据与算力。"
+    },
+    {
+      "id": "e68456f6ff8da5c277b48c9202bf7b38",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "source": "量子位",
+      "time": "2026-12-31T03:41:23.000Z",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "digest": "小米团队发布具身模型XR-2，在RoboCasa365仿真基准以69.2%平均任务成功率登顶non-agentic榜单，并称不认同刻意刷榜。"
     },
     {
       "id": "482a32d79d3123df57020cdae7c856a1",
@@ -167,6 +279,14 @@
       "digest": "Frore Systems 与博通合作，为基于 3.5D XDSiP 平台的 3000W AI XPU 定制 LiquidJet 3D 冷板，针对芯片功耗图优化"
     },
     {
+      "id": "6b44dd6a7b57ddb000f9e3176654327a",
+      "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
+      "source": "极客公园",
+      "time": "2026-12-31T00:49:46.000Z",
+      "url": "http://www.geekpark.net/news/376183",
+      "digest": "《纽约时报》称SpaceX曾用Claude样例训练Grok，马斯克否认其重要性并称已暂停后恢复Anthropic服务，特斯拉上周签长期协议。"
+    },
+    {
       "id": "1df1bfa276a32a485782898820989a28",
       "title": "Snap 最高 5 亿美元和解儿童安全诉讼：每日 90 分钟使用上限，限制夜间、上学期间功能",
       "source": "IT之家",
@@ -245,6 +365,14 @@
       "time": "2026-12-30T17:56:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30719206.html",
       "digest": "上海蚂蚁灵波科技完成60亿元A轮融资，二十多家机构参与，为下半年一级市场少见的大额机器人融资。"
+    },
+    {
+      "id": "60cb9ef755313f6393c4654f307d9934",
+      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+      "source": "极客公园",
+      "time": "2026-12-30T16:40:55.000Z",
+      "url": "http://www.geekpark.net/news/376182",
+      "digest": "OpenAI开发者账号推出新功能，可在iPhone上用文字描述构建并预览App，由Codex生成代码，挑战iOS应用商店生态。"
     },
     {
       "id": "b42fee7edf4bf5cea42e80381fc44007",
@@ -391,6 +519,14 @@
       "digest": "早报提及海外AI数据中心储能订单井喷，我国原创身份认证技术纳入国际标准；苹果研发第二代屏下摄像头。"
     },
     {
+      "id": "e684cb9e51572e47afe3f38b2a04093c",
+      "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
+      "source": "极客公园",
+      "time": "2026-12-30T10:52:16.000Z",
+      "url": "http://www.geekpark.net/news/376172",
+      "digest": "极客公园梳理具身智能行业2026年末的争议与进展，指出GPT-Astra、Skydive、GPT-Ada等模型冲击行业原有信念。"
+    },
+    {
       "id": "e81000a6caf645c023abef9ca0332915",
       "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
       "source": "量子位",
@@ -463,12 +599,36 @@
       "digest": "阿里发布原生全双工实时语音模型Qwen-Audio-4-Live，在FDB全双工评测六项指标中五项第一，可支持智能座舱、办公Agent及语音编程场景。"
     },
     {
+      "id": "9e3e6923cd87639cc2ef1fa26624db9d",
+      "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+      "source": "极客公园",
+      "time": "2026-12-30T03:24:28.000Z",
+      "url": "http://www.geekpark.net/news/376141",
+      "digest": "OpenAI推出邀请制前沿合作计划Voyager及模型GPT-Ada，可设计RISC-V芯片、重写GPU内核，首批客户含AMD、Epic Games等。"
+    },
+    {
+      "id": "9e783834273275dab1ce9928ae123306",
+      "title": "实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口",
+      "source": "极客公园",
+      "time": "2026-12-30T03:22:05.000Z",
+      "url": "http://www.geekpark.net/news/376140",
+      "digest": "月之暗面发布首款Flash模型K3.2 Flash，支持百万token上下文与图片视频输入，国内API输入2元/百万token，与DeepSeek定价拉平。"
+    },
+    {
       "id": "7d17614383b41f164a1ba450304f556b",
       "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
       "source": "爱范儿",
       "time": "2026-12-30T01:04:43.000Z",
       "url": "https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
       "digest": "谷歌证实其Gemini模型独立云端测试环境遭入侵，Gemini 4 Hydrogen与Carbon代码被窃取，暂未发现模型篡改或用户数据泄露，美方已介入调查。"
+    },
+    {
+      "id": "60e188decc42a240446533dd14e33ea0",
+      "title": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」",
+      "source": "极客公园",
+      "time": "2026-12-30T00:26:34.000Z",
+      "url": "http://www.geekpark.net/news/376122",
+      "digest": "Google披露12月24-25日测试环境遭入侵，Gemini 4 Hydrogen与Carbon模型代码被盗，已报案并向SEC提交重大事件文件。"
     },
     {
       "id": "4ef0b8ae9c24caca77fc41d010394490",
@@ -485,6 +645,14 @@
       "time": "2026-12-29T13:56:00.000Z",
       "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30718988.html",
       "digest": "优艾智合12月28日公告因当前市况延期港股全球发售及上市，不订立包销协议，H股未发行，申请股款不计利息全额退回。"
+    },
+    {
+      "id": "91300a322d365c15ff789f0f0e1bdf59",
+      "title": "法律 AI：面壁智法为自己挑选的一场极限考试",
+      "source": "极客公园",
+      "time": "2026-12-29T13:40:14.000Z",
+      "url": "http://www.geekpark.net/news/376116",
+      "digest": "法律AI赛道2026年前三季度融资29亿美元、轮次降至85轮，资金向Harvey、Legora等头部集中，面壁智法切入该市场。"
     },
     {
       "id": "3054a1bd3c7fddb3900308b06d588e41",
@@ -525,6 +693,14 @@
       "time": "2026-12-29T09:43:52.000Z",
       "url": "https://www.qbitai.com/2026/12/520070.html",
       "digest": "360推出AI全自动防御体系，含漏洞挖掘智能体“图龙锋”、攻防平台“破阵子”和自动防御体系“仪天阵”，推动网络安全向主动防御转变。"
+    },
+    {
+      "id": "2c621fe2ef722aac6f7c0d636dcd42e2",
+      "title": "科技巨头为何纷纷自研AI芯片？七大原因解析",
+      "source": "智能制造网",
+      "time": "2026-12-29T09:35:37.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199257.html",
+      "digest": "文章分析科技巨头自研AI芯片的七大原因，指出AI算力需求从模型训练延伸至推理服务和企业级应用。"
     },
     {
       "id": "6b4199ea74db48981dfa65bc4d92c252",
@@ -575,6 +751,14 @@
       "digest": "开发者发现Claude Desktop安装包内含Umber Finch加密模块，可检测CPU、显卡、网络代理及键鼠操作等设备信息，Anthropic称仅为测试，"
     },
     {
+      "id": "2a90b870cf25b6237c1cc49d4898fb47",
+      "title": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
+      "source": "极客公园",
+      "time": "2026-12-29T00:35:50.000Z",
+      "url": "http://www.geekpark.net/news/376058",
+      "digest": "DeepSeek研究员刘胜称今年团队引入大量华为卡，将相关算子MFU优化至95%以上，并预测2027年AI继续冲击各行业。"
+    },
+    {
       "id": "6a07bd0c65d8cb3c310f38d8c851e57e",
       "title": "女武者？智元全球首个具身偶像明日首发！",
       "source": "OFweek机器人",
@@ -599,12 +783,92 @@
       "digest": "爱范儿实测 Anthropic 新发布的 Claude Opus 5.6，并让其生成一条刻意呈现“AI 味”的视频，展示该模型在视频生成上的能力。"
     },
     {
+      "id": "788be6f5903a09df74a66b053859c9e7",
+      "title": "自变量，要给造机器人的同行卖「大脑」了",
+      "source": "极客公园",
+      "time": "2026-12-28T10:43:24.000Z",
+      "url": "http://www.geekpark.net/news/376052",
+      "digest": "自变量更新服务平台「衍进」，以模型即服务方式向机器人厂商开放具身大模型能力，行业出现外购机器人「大脑」趋势。"
+    },
+    {
+      "id": "8c152f761b9263c9931f4a4ced3f3980",
+      "title": "吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台",
+      "source": "极客公园",
+      "time": "2026-12-28T06:51:56.000Z",
+      "url": "http://www.geekpark.net/news/376028",
+      "digest": "上纬新材旗下启元机器人推出消费级具身机器人启元Q1，在吴晓波年终秀亮相，公司称累计量产已达一万台。"
+    },
+    {
+      "id": "30a4f444f8e7279d081049566ac4c2c8",
+      "title": "这 101 款 AI 硬件，为什么能成为年度风向标",
+      "source": "极客公园",
+      "time": "2026-12-28T06:40:47.000Z",
+      "url": "http://www.geekpark.net/news/376025",
+      "digest": "京东Aidol创造营联合京东金榜发布101款年度AI趋势好物，评选结合真实销售与口碑，反映AI硬件从模型能力转向实际工作能力。"
+    },
+    {
+      "id": "6a50f1b40bc188c407b8cfd30d033840",
+      "title": "信阳：AI赋能食品生产监管 智慧防线加快构建",
+      "source": "智能制造网",
+      "time": "2026-12-25T14:25:43.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199386.html",
+      "digest": "信阳市市场监管局推进食品生产环节“互联网+AI监管”接入，全市接入率达100%，提升智慧监管与风险防控能力。"
+    },
+    {
+      "id": "3a515891b9afb9fc91c61cb410e689a4",
+      "title": "29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道",
+      "source": "极客公园",
+      "time": "2026-12-25T00:03:49.000Z",
+      "url": "http://www.geekpark.net/news/375912",
+      "digest": "OpenAI预计2027年算力支出至少900亿美元，或因资金压力加快IPO；其最新融资目标下调至1.25万亿美元估值融200亿美元。"
+    },
+    {
+      "id": "7ca4f9438cc121b7f8a267fb44ffc735",
+      "title": "自变量发布椰仔，兑现具身大模型的硬件红利",
+      "source": "极客公园",
+      "time": "2026-12-23T07:45:52.000Z",
+      "url": "http://www.geekpark.net/news/375834",
+      "digest": "自变量12月22日发布通用服务机器人「椰仔」，采用轮式底盘与机械臂，主打酒店洗衣等家庭服务场景。"
+    },
+    {
+      "id": "eab3a1d896f47cb11e26bd9e74cbe12a",
+      "title": "苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道",
+      "source": "极客公园",
+      "time": "2026-12-23T00:17:43.000Z",
+      "url": "http://www.geekpark.net/news/375797",
+      "digest": "SpaceX星舰第16次试飞首次实现轨道级火箭完整回收，并部署24颗星链V3卫星；Anthropic更新Claude行为规范。"
+    },
+    {
+      "id": "f0169d3c96d4b0c71f28aa1bf35968c0",
+      "title": "Opus 5.6 实测：失去用户的信任后的旗舰模型，再难 SOTA",
+      "source": "极客公园",
+      "time": "2026-12-22T15:32:37.000Z",
+      "url": "http://www.geekpark.net/news/375795",
+      "digest": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，但此前封号潮误伤用户及信任滑坡，使其旗舰模型口碑承压。"
+    },
+    {
+      "id": "ece42ed31ab04770f55249abf9aac838",
+      "title": "AI 动画走到新拐点，OiiOii 和可灵想寻找 AI 时代的神笔马良",
+      "source": "极客公园",
+      "time": "2026-12-22T06:22:44.000Z",
+      "url": "http://www.geekpark.net/news/375768",
+      "digest": "OiiOii平台创作者借助可灵Kling 4.5 Preview生成动画作品，在X、抖音等平台获得高播放量，AI动画创作热度上升。"
+    },
+    {
       "id": "d96eade54afe4e3722bfb54ade0bb4b5",
       "title": "京津冀机器人产业链专场在北京成功举办",
       "source": "智能制造网",
       "time": "2025-10-11T10:23:48.000Z",
       "url": "https://www.gkzhan.com/news/detail/199316.html",
       "digest": "京津冀“一月一链、一季一群”机器人产业链专场在京举办，由工信部中小企业发展促进中心等组织，推动上下游供需对接。"
+    },
+    {
+      "id": "2e586454989832d3e5ed0eb597da750b",
+      "title": "2026年工业和信息化领域创新任务揭榜挂帅信息技术方向项目清单",
+      "source": "智能制造网",
+      "time": "2025-09-12T11:44:02.000Z",
+      "url": "https://www.gkzhan.com/news/detail/199374.html",
+      "digest": "工信部等七部门公示2026年创新任务揭榜挂帅项目清单，涵盖金融信息技术、工业专用软件、大数据技术专题。"
     }
   ]
 }
